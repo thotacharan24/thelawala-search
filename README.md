@@ -107,7 +107,7 @@ Create a new app using these settings:
 
 The app starts in Demo mode. Its committed catalogue, inventory, price factors, and search log under `data/demo/` are deterministic synthetic data, not company data. Original datasets are neither required nor included; selecting Original mode reports missing files rather than substituting demo data.
 
-The interface offers Demo and Original modes, examples, result count and latency, stock labels, and a clear no-results state. The initialized engine is cached by mode and source-file signatures, so edits to data/configuration invalidate the cache.
+The interface offers a locked light-green theme, Demo and Original modes, quick-search examples, an explicitly submitted search, readable product and stock cards, result count and latency, and a clear no-results state. The initialized engine is cached by mode and source-file signatures, so edits to data/configuration invalidate the cache.
 
 ## Batch search
 
@@ -130,11 +130,13 @@ Use `--mode original --data-dir data\original --output outputs\original_batch_re
 - `evaluation/relevance_judgements.json` is a reviewable, **AI/rule-generated provisional** label set based on actual demo SKUs. `outputs/evaluation_results.json` reports Precision@10 (relevant results divided by 10 even for shorter lists), NDCG@10, supported-query zero-result rate, unsupported-query rejection, budget compliance, and SKU validity. Unsupported queries are excluded from supported-query ranking averages. Recall@10 is omitted because label completeness has not been independently reviewed.
 - Latest demo execution: Precision@10 **0.9947**, NDCG@10 **0.9967**, supported-query zero-result rate **0%**, unsupported-query rejection **100%**, budget compliance **true**, SKU validity **true**. These metrics use synthetic data and provisional labels; they are not manually judged quality results or evidence of improvement on company searches.
 - `outputs/benchmark_results.json` is from an executed 20,000-searchable-product synthetic benchmark: load **0.50 s**, index construction **10.45 s**, median search **9.67 ms**, p95 **29.44 ms**, maximum **32.06 ms**, Python-tracked peak **42.99 MiB**. It used 5 warm-up and 60 measured queries on Python 3.13.9 / Windows 11. Memory uses `tracemalloc` and excludes native allocations. Treat all timings as local indicative measurements, not service guarantees.
-- Latest automated suite: **63 passed, 0 failed, 0 skipped**. Python compilation checks also passed. Streamlit AppTest rendered the page with the synthetic-data notice and no app exceptions; a local server returned HTTP 200 on its health and home endpoints.
+- Latest automated suite: **64 passed, 0 failed, 0 skipped**. Python compilation checks also passed. Streamlit AppTest verified the synthetic-data notice and submitted search results; the browser check confirmed readable English and Telugu labels and a responsive 390px mobile layout. A local server returned HTTP 200 on its health and home endpoints.
 
 ## Project layout
 
 ```text
+.streamlit/
+  config.toml              # locked light-green theme and readable text palette
 data/
   demo/                   # reproducible synthetic catalogue, inventory, logs, factors
   original/

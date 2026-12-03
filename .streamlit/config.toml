@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#166534"
+backgroundColor = "#F8FBF8"
+secondaryBackgroundColor = "#EDF5EF"
+textColor = "#17231B"
+linkColor = "#14532D"
+borderColor = "#9AAF9E"
+font = "sans-serif"
+headingFont = "sans-serif"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["32px", "24px", "20px", "18px", "16px", "14px"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+baseRadius = "medium"
+buttonRadius = "medium"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+greenColor = "#166534"
+greenBackgroundColor = "#E8F4EB"
+greenTextColor = "#14532D"
+orangeColor = "#8A4B08"
+orangeBackgroundColor = "#FFF4E5"
+orangeTextColor = "#7C2D12"
