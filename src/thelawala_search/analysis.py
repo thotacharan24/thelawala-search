@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Optional
 
 from .aliases import normalize_text
-from .config import OUTPUT_DIR, DataValidationError
+from .config import OUTPUT_DIR, PROJECT_ROOT, DataValidationError
 from .data_loader import load_dataset, resolve_data_directory
 from .query_parser import parse_pack_size
 
@@ -21,6 +21,10 @@ def build_report(data_dir: Optional[Path] = None, mode: str = "demo") -> str:
     inventory = list(dataset.latest_inventory.values())
     logs = dataset.search_logs
     source_label = "synthetic demo data" if mode == "demo" else "original-data directory"
+    try:
+        data_directory = dataset.directory.resolve().relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        data_directory = "external directory (path omitted)"
     sku_counts = Counter(row["sku_id"] for row in catalog)
     inventory_counts = Counter(row["sku_id"] for row in raw_inventory)
     duplicates = Counter(
@@ -92,7 +96,7 @@ def build_report(data_dir: Optional[Path] = None, mode: str = "demo") -> str:
 
     lines = [
         f"Dataset source: {source_label}",
-        f"Data directory: {dataset.directory}",
+        f"Data directory: {data_directory}",
         "",
         "Record counts",
         f"  Catalogue records: {len(catalog)}",

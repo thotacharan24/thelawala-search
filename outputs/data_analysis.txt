@@ -1,5 +1,5 @@
 Dataset source: synthetic demo data
-Data directory: C:\Users\vishr\OneDrive\Desktop\thelawala-search\data\demo
+Data directory: data/demo
 
 Record counts
   Catalogue records: 1100

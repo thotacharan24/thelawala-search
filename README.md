@@ -83,17 +83,29 @@ Python 3.10 or newer is the target. The executed verification environment was Py
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m pip install -e ".[test]"
 ```
 
-The declared/tested dependency versions in the execution environment were Streamlit 1.49.1, Pandas 2.3.2, NumPy 2.3.5, RapidFuzz 3.13.0, and pytest 8.4.2. The version ranges in the manifests allow supported Python 3.10+ resolution; Python 3.10 itself was not tested here.
+The deployment dependency ranges are declared in `pyproject.toml`; `requirements.txt` installs this project in editable mode so the `src/` package imports correctly on Streamlit Community Cloud. The local test extra adds pytest. This deployment check used Streamlit 1.68.0, Pandas 2.3.3, NumPy 2.3.5, RapidFuzz 3.14.7, and pytest 8.4.2. Python 3.13.9 was tested; Python 3.10 is supported by the metadata but was not tested here.
 
 Start the application:
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
+
+### Deploy on Streamlit Community Cloud
+
+Create a new app using these settings:
+
+- **Repository:** `https://github.com/thotacharan24/thelawala-search`
+- **Branch:** `main`
+- **Main file path:** `app.py`
+- **Python version:** `3.13` (the version tested for this project)
+- **Dependencies:** root `requirements.txt`; it installs the local project with `-e .` and gets runtime dependencies from `pyproject.toml`.
+- **Secrets:** none required; leave the Secrets field empty.
+
+The app starts in Demo mode. Its committed catalogue, inventory, price factors, and search log under `data/demo/` are deterministic synthetic data, not company data. Original datasets are neither required nor included; selecting Original mode reports missing files rather than substituting demo data.
 
 The interface offers Demo and Original modes, examples, result count and latency, stock labels, and a clear no-results state. The initialized engine is cached by mode and source-file signatures, so edits to data/configuration invalidate the cache.
 
