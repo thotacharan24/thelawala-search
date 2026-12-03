@@ -1,0 +1,11 @@
+{
+  "thela_direct": 1.0,
+  "local_vendor": 1.0,
+  "metro_feed": 0.01,
+  "_notice": "Synthetic demo conversion factors only; not verified company supplier units.",
+  "_rules": {
+    "thela_direct": "Raw synthetic prices are INR.",
+    "local_vendor": "Raw synthetic prices are INR.",
+    "metro_feed": "Raw synthetic prices are paise and multiplied by 0.01 to obtain INR."
+  }
+}

@@ -1,0 +1,1101 @@
+sku_id,name,brand,category,size,price,supplier,description
+DEMO0000,Milk,Godavari Dairy,Dairy & Eggs,1 litre,60.0,thela_direct,
+DEMO0001,Milk,Thela Fresh,Dairy & Eggs,500 ml,30.0,local_vendor,
+DEMO0002,Chocolate Milk,Godavari Dairy,Dairy & Eggs,500 ml,5500.0,metro_feed,
+DEMO0003,Milk Powder,Thela Select,Dairy & Eggs,1 kg,350.0,thela_direct,
+DEMO0004,Paneer,Thela Fresh,Dairy & Eggs,200 g,90.0,local_vendor,
+DEMO0005,Curd,Godavari Dairy,Dairy & Eggs,500 g,4000.0,metro_feed,
+DEMO0006,Toor Dal,Thela Select,Rice & Dal,1 kg,150.0,thela_direct,
+DEMO0007,Masoor Dal,Thela Select,Rice & Dal,1 kg,100.0,local_vendor,
+DEMO0008,Rice,Thela Select,Rice & Dal,1 kg,6500.0,metro_feed,
+DEMO0009,Rice,Local Farm,Rice & Dal,5 kg,300.0,thela_direct,
+DEMO0010,Sunflower Oil,Deccan Gold,Oils & Ghee,1 litre,140.0,local_vendor,
+DEMO0011,Sunflower Oil,Thela Select,Oils & Ghee,2 litre,26000.0,metro_feed,
+DEMO0012,Ghee,Deccan Gold,Oils & Ghee,500 ml,350.0,thela_direct,
+DEMO0013,Atta,Thela Select,Atta,5 kg,240.0,local_vendor,
+DEMO0014,Atta,Local Farm,Atta,1 kg,5500.0,metro_feed,
+DEMO0015,Brinjal,Local Farm,Vegetables,500 g,25.0,thela_direct,
+DEMO0016,Drumstick,Local Farm,Vegetables,250 g,30.0,local_vendor,
+DEMO0017,Shampoo,Demo Brand,Personal Care,200 ml,11000.0,metro_feed,
+DEMO0018,Milk,Demo Brand,Dairy & Eggs,1 litre,55.0,thela_direct,
+DEMO0019,Milk,Old Brand,Dairy & Eggs,1 litre,50.0,local_vendor,
+DEMO0020,Basmati Rice,Thela Select,Rice & Dal,1 kg,110.0,thela_direct,
+DEMO0021,Groundnut Oil,Deccan Gold,Oils & Ghee,1 litre,180.0,local_vendor,
+DEMO0022,Organic Curd,Thela Fresh,Dairy & Eggs,400 g,4800.0,metro_feed,
+DEMO0023,Eggs,Farm Basket,Dairy & Eggs,6 pcs,54.0,thela_direct,
+DEMO0024,Tomato,Local Farm,Vegetables,500 g,32.0,local_vendor,
+DEMO0025,Daily Organic Milk,Green Valley Demo,Dairy & Eggs,500 ml,86.19,local_vendor,Daily Organic Milk grocery product
+DEMO0026,Family Pack Whole Grain Chocolate Milk,Daily Needs Demo,Dairy & Eggs,500 ml,8151.0,metro_feed,
+DEMO0027,Select Fortified Milk Powder,Thela Fresh,Dairy & Eggs,1 kg,301.0,thela_direct,Select Fortified Milk Powder grocery product
+DEMO0028,Curd,Godavari Dairy,Dairy & Eggs,500 g,46.54,local_vendor,Fresh Low Fat Curd grocery product
+DEMO0029,Value Unsweetened Paneer,Deccan Gold,Dairy & Eggs,1 kg,8370.0,metro_feed,Value Unsweetened Paneer grocery product
+DEMO0030,Classic Long Grain Toor Dal,Farm Basket,Rice & Dal,500 g,188.18,thela_direct,Classic Long Grain Toor Dal grocery product
+DEMO0031,Premium Cold Pressed Masoor Dal,Demo Brand,Rice & Dal,1 kg,100.0,local_vendor,Premium Cold Pressed Masoor Dal grocery product
+DEMO0032,Rice,Synthetic Foods,Rice & Dal,10 kg,8745.75,metro_feed,Daily Rich Taste Rice grocery product
+DEMO0033,Select Everyday Basmati Rice,Daily Needs Demo,Rice & Dal,1 kg,117.7,thela_direct,Select Everyday Basmati Rice grocery product
+DEMO0034,Fresh Natural Atta,Thela Select,Atta,5 kg,79.01,local_vendor,Fresh Natural Atta grocery product
+DEMO0035,Value Pure Sunflower Oil,Thela Fresh,Oils & Ghee,500 ml,20748.0,metro_feed,Value Pure Sunflower Oil grocery product
+DEMO0036,Groundnut Oil,Deccan Gold,Oils & Ghee,1 litre,154.8,thela_direct,Classic Family Choice Groundnut Oil grocery product
+DEMO0037,Premium Harvest Ghee,Local Farm,Oils & Ghee,1 litre,313.25,local_vendor,Premium Harvest Ghee grocery product
+DEMO0038,Daily Traditional Shampoo,Farm Basket,Personal Care,100 ml,13299.0,metro_feed,Daily Traditional Shampoo grocery product
+DEMO0039,Family Pack Farmhouse Brinjal,Synthetic Foods,Vegetables,500 g,31.36,thela_direct,
+DEMO0040,Drumstick,Green Valley Demo,Vegetables,1 kg,30.0,local_vendor,Select Whole Grain Drumstick grocery product
+DEMO0041,Fresh Fortified Tomato,Daily Needs Demo,Vegetables,500 g,4305.6,metro_feed,Fresh Fortified Tomato grocery product
+DEMO0042,Value Low Fat Onion,Thela Fresh,Vegetables,5 kg,50.08,thela_direct,Value Low Fat Onion grocery product
+DEMO0043,Classic Unsweetened Potato,Godavari Dairy,Vegetables,500 g,43.09,local_vendor,Classic Unsweetened Potato grocery product
+DEMO0044,Banana,Deccan Gold,Fruits,12 pcs,6669.0,metro_feed,Daily Long Grain Banana grocery product
+DEMO0045,Family Pack Cold Pressed Apple,Farm Basket,Fruits,2 kg,156.52,thela_direct,Family Pack Cold Pressed Apple grocery product
+DEMO0046,Select Rich Taste Toothpaste,Demo Brand,Personal Care,100 g,93.08,local_vendor,Select Rich Taste Toothpaste grocery product
+DEMO0047,Fresh Everyday Dishwash Liquid,Synthetic Foods,Household,500 ml,11485.5,metro_feed,Fresh Everyday Dishwash Liquid grocery product
+DEMO0048,Tea,Daily Needs Demo,Beverages,1 kg,154.4,thela_direct,Value Natural Tea grocery product
+DEMO0049,Classic Pure Coffee,Thela Select,Beverages,200 g,286.0,local_vendor,Classic Pure Coffee grocery product
+DEMO0050,Premium Family Choice Salt,Thela Fresh,Staples,2 kg,2960.1,metro_feed,Premium Family Choice Salt grocery product
+DEMO0051,Daily Harvest Sugar,Deccan Gold,Staples,1 kg,48.15,thela_direct,Daily Harvest Sugar grocery product
+DEMO0052,Chana Dal,Local Farm,Rice & Dal,1 kg,104.97,local_vendor,
+DEMO0053,Select Fortified Milk,Synthetic Foods,Dairy & Eggs,1 litre,6840.0,metro_feed,Select Fortified Milk grocery product
+DEMO0054,Fresh Low Fat Chocolate Milk,Daily Needs Demo,Dairy & Eggs,1 litre,47.3,thela_direct,Fresh Low Fat Chocolate Milk grocery product
+DEMO0055,Classic Unsweetened Milk Powder,Thela Select,Dairy & Eggs,200 g,407.23,local_vendor,Classic Unsweetened Milk Powder grocery product
+DEMO0056,Curd,Thela Fresh,Dairy & Eggs,1 kg,3720.0,metro_feed,Premium Long Grain Curd grocery product
+DEMO0057,Daily Cold Pressed Paneer,Deccan Gold,Dairy & Eggs,200 g,112.91,thela_direct,Daily Cold Pressed Paneer grocery product
+DEMO0058,Family Pack Rich Taste Toor Dal,Local Farm,Rice & Dal,1 kg,150.0,local_vendor,Family Pack Rich Taste Toor Dal grocery product
+DEMO0059,Select Everyday Masoor Dal,Farm Basket,Rice & Dal,2 kg,13455.0,metro_feed,Select Everyday Masoor Dal grocery product
+DEMO0060,Rice,Synthetic Foods,Rice & Dal,1 kg,69.55,thela_direct,Fresh Natural Rice grocery product
+DEMO0061,Value Pure Basmati Rice,Green Valley Demo,Rice & Dal,5 kg,158.02,local_vendor,Value Pure Basmati Rice grocery product
+DEMO0062,Classic Family Choice Atta,Daily Needs Demo,Atta,10 kg,8151.0,metro_feed,Classic Family Choice Atta grocery product
+DEMO0063,Premium Harvest Sunflower Oil,Thela Fresh,Oils & Ghee,1 litre,120.4,thela_direct,Premium Harvest Sunflower Oil grocery product
+DEMO0064,Groundnut Oil,Godavari Dairy,Oils & Ghee,2 litre,209.43,local_vendor,Daily Traditional Groundnut Oil grocery product
+DEMO0065,Family Pack Farmhouse Ghee,Deccan Gold,Oils & Ghee,200 ml,42315.0,metro_feed,
+DEMO0066,Fresh Whole Grain Shampoo,Farm Basket,Personal Care,200 ml,138.0,thela_direct,Fresh Whole Grain Shampoo grocery product
+DEMO0067,Value Fortified Brinjal,Demo Brand,Vegetables,1 kg,25.0,local_vendor,Value Fortified Brinjal grocery product
+DEMO0068,Drumstick,Synthetic Foods,Vegetables,250 g,4036.5,metro_feed,Classic Low Fat Drumstick grocery product
+DEMO0069,Premium Unsweetened Tomato,Daily Needs Demo,Vegetables,1 kg,34.24,thela_direct,Premium Unsweetened Tomato grocery product
+DEMO0070,Daily Long Grain Onion,Thela Select,Vegetables,500 g,51.71,local_vendor,Daily Long Grain Onion grocery product
+DEMO0071,Family Pack Cold Pressed Potato,Thela Fresh,Vegetables,1 kg,3420.0,metro_feed,Family Pack Cold Pressed Potato grocery product
+DEMO0072,Banana,Deccan Gold,Fruits,1 kg,38.7,thela_direct,Select Rich Taste Banana grocery product
+DEMO0073,Fresh Everyday Apple,Local Farm,Fruits,500 g,162.89,local_vendor,Fresh Everyday Apple grocery product
+DEMO0074,Value Natural Toothpaste,Farm Basket,Personal Care,150 g,9672.0,metro_feed,Value Natural Toothpaste grocery product
+DEMO0075,Classic Pure Dishwash Liquid,Synthetic Foods,Household,1 litre,91.67,thela_direct,Classic Pure Dishwash Liquid grocery product
+DEMO0076,Tea,Green Valley Demo,Beverages,250 g,208.0,local_vendor,Premium Family Choice Tea grocery product
+DEMO0077,Family Pack Harvest Coffee,Daily Needs Demo,Beverages,500 g,29601.0,metro_feed,Family Pack Harvest Coffee grocery product
+DEMO0078,Select Organic Salt,Thela Fresh,Staples,500 g,30.6,thela_direct,
+DEMO0079,Fresh Farmhouse Sugar,Godavari Dairy,Staples,2 kg,64.64,local_vendor,Fresh Farmhouse Sugar grocery product
+DEMO0080,Chana Dal,Deccan Gold,Rice & Dal,2 kg,14079.0,metro_feed,Value Whole Grain Chana Dal grocery product
+DEMO0081,Classic Unsweetened Milk,Synthetic Foods,Dairy & Eggs,2 litre,67.08,thela_direct,Classic Unsweetened Milk grocery product
+DEMO0082,Premium Long Grain Chocolate Milk,Green Valley Demo,Dairy & Eggs,200 ml,63.99,local_vendor,Premium Long Grain Chocolate Milk grocery product
+DEMO0083,Daily Cold Pressed Milk Powder,Daily Needs Demo,Dairy & Eggs,500 g,42315.0,metro_feed,Daily Cold Pressed Milk Powder grocery product
+DEMO0084,Curd,Thela Fresh,Dairy & Eggs,200 g,50.18,thela_direct,Family Pack Rich Taste Curd grocery product
+DEMO0085,Select Everyday Paneer,Godavari Dairy,Dairy & Eggs,500 g,117.0,local_vendor,Select Everyday Paneer grocery product
+DEMO0086,Fresh Natural Toor Dal,Deccan Gold,Rice & Dal,2 kg,20182.5,metro_feed,Fresh Natural Toor Dal grocery product
+DEMO0087,Value Pure Masoor Dal,Farm Basket,Rice & Dal,500 g,139.1,thela_direct,Value Pure Masoor Dal grocery product
+DEMO0088,Rice,Demo Brand,Rice & Dal,5 kg,93.37,local_vendor,Premium Family Choice Rice grocery product
+DEMO0089,Daily Harvest Basmati Rice,Synthetic Foods,Rice & Dal,10 kg,16302.0,metro_feed,Daily Harvest Basmati Rice grocery product
+DEMO0090,Family Pack Traditional Atta,Daily Needs Demo,Atta,1 kg,47.3,thela_direct,Family Pack Traditional Atta grocery product
+DEMO0091,Select Farmhouse Sunflower Oil,Thela Select,Oils & Ghee,2 litre,162.89,local_vendor,
+DEMO0092,Groundnut Oil,Thela Fresh,Oils & Ghee,500 ml,21762.0,metro_feed,Fresh Whole Grain Groundnut Oil grocery product
+DEMO0093,Value Fortified Ghee,Deccan Gold,Oils & Ghee,500 ml,439.07,thela_direct,Value Fortified Ghee grocery product
+DEMO0094,Classic Low Fat Shampoo,Local Farm,Personal Care,500 ml,143.0,local_vendor,Classic Low Fat Shampoo grocery product
+DEMO0095,Premium Unsweetened Brinjal,Farm Basket,Vegetables,250 g,3363.75,metro_feed,Premium Unsweetened Brinjal grocery product
+DEMO0096,Drumstick,Synthetic Foods,Vegetables,500 g,41.73,thela_direct,Daily Long Grain Drumstick grocery product
+DEMO0097,FAMILY PACK COLD PRESSED TOMATO,Green Valley Demo,Vegetables,2 kg,45.97,local_vendor,Family Pack Cold Pressed Tomato grocery product
+DEMO0098,Select Rich Taste Onion,Daily Needs Demo,Vegetables,1 kg,4104.0,metro_feed,Select Rich Taste Onion grocery product
+DEMO0099,Value Everyday Potato,Thela Fresh,Vegetables,5 kg,33.54,thela_direct,Value Everyday Potato grocery product
+DEMO0100,Banana,Godavari Dairy,Fruits,6 pcs,40.27,local_vendor,Classic Natural Banana grocery product
+DEMO0101,Premium Pure Apple,Deccan Gold,Fruits,1 kg,13020.0,metro_feed,Premium Pure Apple grocery product
+DEMO0102,Daily Family Choice Toothpaste,Farm Basket,Personal Care,200 g,100.36,thela_direct,Daily Family Choice Toothpaste grocery product
+DEMO0103,Family Pack Harvest Dishwash Liquid,Demo Brand,Household,250 ml,123.5,local_vendor,Family Pack Harvest Dishwash Liquid grocery product
+DEMO0104,Tea,Synthetic Foods,Beverages,500 g,21528.0,metro_feed,
+DEMO0105,Fresh Farmhouse Coffee,Daily Needs Demo,Beverages,100 g,306.02,thela_direct,Fresh Farmhouse Coffee grocery product
+DEMO0106,Value Whole Grain Salt,Thela Select,Staples,1 kg,24.31,local_vendor,Value Whole Grain Salt grocery product
+DEMO0107,Classic Fortified Sugar,Thela Fresh,Staples,5 kg,6669.0,metro_feed,Classic Fortified Sugar grocery product
+DEMO0108,Chana Dal,Deccan Gold,Rice & Dal,500 g,106.21,thela_direct,Premium Low Fat Chana Dal grocery product
+DEMO0109,Daily Cold Pressed Milk,Demo Brand,Dairy & Eggs,500 ml,69.81,local_vendor,Daily Cold Pressed Milk grocery product
+DEMO0110,Select Rich Taste Chocolate Milk,Synthetic Foods,Dairy & Eggs,500 ml,6649.5,metro_feed,Select Rich Taste Chocolate Milk grocery product
+DEMO0111,Fresh Everyday Milk Powder,Daily Needs Demo,Dairy & Eggs,1 kg,337.75,thela_direct,Fresh Everyday Milk Powder grocery product
+DEMO0112,Curd,Thela Select,Dairy & Eggs,500 g,52.0,local_vendor,Value Natural Curd grocery product
+DEMO0113,Classic Pure Paneer,Thela Fresh,Dairy & Eggs,1 kg,9315.0,metro_feed,Classic Pure Paneer grocery product
+DEMO0114,Premium Family Choice Toor Dal,Deccan Gold,Rice & Dal,500 g,208.65,thela_direct,Premium Family Choice Toor Dal grocery product
+DEMO0115,Daily Harvest Masoor Dal,Local Farm,Rice & Dal,1 kg,110.5,local_vendor,Daily Harvest Masoor Dal grocery product
+DEMO0116,Rice,Farm Basket,Rice & Dal,10 kg,9633.0,metro_feed,Family Pack Traditional Rice grocery product
+DEMO0117,Select Farmhouse Basmati Rice,Synthetic Foods,Rice & Dal,1 kg,94.6,thela_direct,
+DEMO0118,Fresh Whole Grain Atta,Green Valley Demo,Atta,5 kg,63.99,local_vendor,Fresh Whole Grain Atta grocery product
+DEMO0119,Value Fortified Sunflower Oil,Daily Needs Demo,Oils & Ghee,500 ml,16926.0,metro_feed,Value Fortified Sunflower Oil grocery product
+DEMO0120,Groundnut Oil,Thela Fresh,Oils & Ghee,1 litre,173.7,thela_direct,Classic Low Fat Groundnut Oil grocery product
+DEMO0121,Daily Unsweetened Ghee,Godavari Dairy,Oils & Ghee,1 litre,350.0,local_vendor,Daily Unsweetened Ghee grocery product
+DEMO0122,Family Pack Long Grain Shampoo,Deccan Gold,Personal Care,100 ml,14800.5,metro_feed,Family Pack Long Grain Shampoo grocery product
+DEMO0123,Select Cold Pressed Brinjal,Farm Basket,Vegetables,500 g,34.77,thela_direct,Select Cold Pressed Brinjal grocery product
+DEMO0124,Drumstick,Demo Brand,Vegetables,1 kg,33.15,local_vendor,Fresh Rich Taste Drumstick grocery product
+DEMO0125,Value Everyday Tomato,Synthetic Foods,Vegetables,500 g,4742.4,metro_feed,Value Everyday Tomato grocery product
+DEMO0126,Classic Natural Onion,Daily Needs Demo,Vegetables,5 kg,40.25,thela_direct,Classic Natural Onion grocery product
+DEMO0127,Premium Pure Potato,Thela Select,Vegetables,500 g,34.91,local_vendor,Premium Pure Potato grocery product
+DEMO0128,Banana,Thela Fresh,Fruits,12 pcs,5440.5,metro_feed,Daily Family Choice Banana grocery product
+DEMO0129,Family Pack Harvest Apple,Deccan Gold,Fruits,2 kg,175.63,thela_direct,Family Pack Harvest Apple grocery product
+DEMO0130,Select Organic Toothpaste,Local Farm,Personal Care,100 g,104.0,local_vendor,
+DEMO0131,Fresh Farmhouse Dishwash Liquid,Farm Basket,Household,500 ml,12782.25,metro_feed,Fresh Farmhouse Dishwash Liquid grocery product
+DEMO0132,Tea,Synthetic Foods,Beverages,1 kg,171.2,thela_direct,Classic Whole Grain Tea grocery product
+DEMO0133,Premium Fortified Coffee,Green Valley Demo,Beverages,200 g,316.03,local_vendor,Premium Fortified Coffee grocery product
+DEMO0134,Daily Low Fat Salt,Daily Needs Demo,Staples,2 kg,3260.4,metro_feed,Daily Low Fat Salt grocery product
+DEMO0135,Family Pack Unsweetened Sugar,Thela Fresh,Staples,1 kg,38.7,thela_direct,Family Pack Unsweetened Sugar grocery product
+DEMO0136,Chana Dal,Godavari Dairy,Rice & Dal,1 kg,85.03,local_vendor,Select Long Grain Chana Dal grocery product
+DEMO0137,Fresh Everyday Milk,Farm Basket,Dairy & Eggs,1 litre,5580.0,metro_feed,Fresh Everyday Milk grocery product
+DEMO0138,Value Natural Chocolate Milk,Synthetic Foods,Dairy & Eggs,1 litre,53.07,thela_direct,Value Natural Chocolate Milk grocery product
+DEMO0139,Classic Pure Milk Powder,Green Valley Demo,Dairy & Eggs,200 g,455.0,local_vendor,Classic Pure Milk Powder grocery product
+DEMO0140,Curd,Daily Needs Demo,Dairy & Eggs,1 kg,4140.0,metro_feed,Premium Family Choice Curd grocery product
+DEMO0141,Daily Harvest Paneer,Thela Fresh,Dairy & Eggs,200 g,125.19,thela_direct,Daily Harvest Paneer grocery product
+DEMO0142,Family Pack Traditional Toor Dal,Godavari Dairy,Rice & Dal,1 kg,165.75,local_vendor,Family Pack Traditional Toor Dal grocery product
+DEMO0143,Fresh Farmhouse Masoor Dal,Deccan Gold,Rice & Dal,2 kg,14820.0,metro_feed,
+DEMO0144,Rice,Farm Basket,Rice & Dal,1 kg,55.9,thela_direct,Value Whole Grain Rice grocery product
+DEMO0145,Classic Fortified Basmati Rice,Demo Brand,Rice & Dal,5 kg,127.99,local_vendor,Classic Fortified Basmati Rice grocery product
+DEMO0146,Premium Low Fat Atta,Synthetic Foods,Atta,10 kg,6649.5,metro_feed,Premium Low Fat Atta grocery product
+DEMO0147,Daily Unsweetened Sunflower Oil,Daily Needs Demo,Oils & Ghee,1 litre,135.1,thela_direct,Daily Unsweetened Sunflower Oil grocery product
+DEMO0148,Groundnut Oil,Thela Select,Oils & Ghee,2 litre,234.0,local_vendor,Family Pack Long Grain Groundnut Oil grocery product
+DEMO0149,Select Cold Pressed Ghee,Thela Fresh,Oils & Ghee,200 ml,47092.5,metro_feed,Select Cold Pressed Ghee grocery product
+DEMO0150,Fresh Rich Taste Shampoo,Deccan Gold,Personal Care,200 ml,153.01,thela_direct,Fresh Rich Taste Shampoo grocery product
+DEMO0151,Value Everyday Brinjal,Local Farm,Vegetables,1 kg,27.62,local_vendor,Value Everyday Brinjal grocery product
+DEMO0152,Drumstick,Farm Basket,Vegetables,250 g,4446.0,metro_feed,Classic Natural Drumstick grocery product
+DEMO0153,Premium Pure Tomato,Synthetic Foods,Vegetables,1 kg,27.52,thela_direct,Premium Pure Tomato grocery product
+DEMO0154,Family Pack Family Choice Onion,Green Valley Demo,Vegetables,500 g,41.89,local_vendor,Family Pack Family Choice Onion grocery product
+DEMO0155,Select Harvest Potato,Daily Needs Demo,Vegetables,1 kg,2790.0,metro_feed,Select Harvest Potato grocery product
+DEMO0156,Banana,Thela Fresh,Fruits,1 kg,43.42,thela_direct,
+DEMO0157,Value Farmhouse Apple,Godavari Dairy,Fruits,500 g,182.0,local_vendor,Value Farmhouse Apple grocery product
+DEMO0158,Classic Whole Grain Toothpaste,Deccan Gold,Personal Care,150 g,10764.0,metro_feed,Classic Whole Grain Toothpaste grocery product
+DEMO0159,Premium Fortified Dishwash Liquid,Farm Basket,Household,1 litre,101.65,thela_direct,Premium Fortified Dishwash Liquid grocery product
+DEMO0160,Tea,Demo Brand,Beverages,250 g,229.84,local_vendor,Daily Low Fat Tea grocery product
+DEMO0161,Family Pack Unsweetened Coffee,Synthetic Foods,Beverages,500 g,32604.0,metro_feed,Family Pack Unsweetened Coffee grocery product
+DEMO0162,Select Long Grain Salt,Daily Needs Demo,Staples,500 g,24.6,thela_direct,Select Long Grain Salt grocery product
+DEMO0163,Fresh Cold Pressed Sugar,Thela Select,Staples,2 kg,52.36,local_vendor,Fresh Cold Pressed Sugar grocery product
+DEMO0164,Chana Dal,Thela Fresh,Rice & Dal,2 kg,11485.5,metro_feed,Value Rich Taste Chana Dal grocery product
+DEMO0165,Premium Pure Milk,Farm Basket,Dairy & Eggs,2 litre,75.27,thela_direct,Premium Pure Milk grocery product
+DEMO0166,Daily Family Choice Chocolate Milk,Demo Brand,Dairy & Eggs,200 ml,71.5,local_vendor,Daily Family Choice Chocolate Milk grocery product
+DEMO0167,Family Pack Harvest Milk Powder,Synthetic Foods,Dairy & Eggs,500 g,47092.5,metro_feed,Family Pack Harvest Milk Powder grocery product
+DEMO0168,Curd,Daily Needs Demo,Dairy & Eggs,200 g,55.64,thela_direct,Select Traditional Curd grocery product
+DEMO0169,Fresh Farmhouse Paneer,Thela Select,Dairy & Eggs,500 g,129.28,local_vendor,
+DEMO0170,Value Whole Grain Toor Dal,Thela Fresh,Rice & Dal,2 kg,22230.0,metro_feed,Value Whole Grain Toor Dal grocery product
+DEMO0171,Classic Fortified Masoor Dal,Deccan Gold,Rice & Dal,500 g,111.8,thela_direct,Classic Fortified Masoor Dal grocery product
+DEMO0172,Rice,Local Farm,Rice & Dal,5 kg,75.63,local_vendor,Premium Low Fat Rice grocery product
+DEMO0173,Daily Unsweetened Basmati Rice,Farm Basket,Rice & Dal,10 kg,13299.0,metro_feed,Daily Unsweetened Basmati Rice grocery product
+DEMO0174,Family Pack Long Grain Atta,Synthetic Foods,Atta,1 kg,53.07,thela_direct,Family Pack Long Grain Atta grocery product
+DEMO0175,Select Cold Pressed Sunflower Oil,Green Valley Demo,Oils & Ghee,2 litre,182.0,local_vendor,Select Cold Pressed Sunflower Oil grocery product
+DEMO0176,Groundnut Oil,Daily Needs Demo,Oils & Ghee,500 ml,24219.0,metro_feed,Value Rich Taste Groundnut Oil grocery product
+DEMO0177,Classic Everyday Ghee,Thela Fresh,Oils & Ghee,500 ml,486.85,thela_direct,Classic Everyday Ghee grocery product
+DEMO0178,Premium Natural Shampoo,Godavari Dairy,Personal Care,500 ml,158.02,local_vendor,Premium Natural Shampoo grocery product
+DEMO0179,Daily Pure Brinjal,Deccan Gold,Vegetables,250 g,3705.0,metro_feed,Daily Pure Brinjal grocery product
+DEMO0180,Drumstick,Farm Basket,Vegetables,500 g,33.54,thela_direct,Family Pack Family Choice Drumstick grocery product
+DEMO0181,Select Harvest Tomato,Demo Brand,Vegetables,2 kg,37.23,local_vendor,Select Harvest Tomato grocery product
+DEMO0182,Fresh Organic Onion,Synthetic Foods,Vegetables,1 kg,3348.0,metro_feed,
+DEMO0183,Value Farmhouse Potato,Daily Needs Demo,Vegetables,5 kg,37.63,thela_direct,Value Farmhouse Potato grocery product
+DEMO0184,Banana,Thela Select,Fruits,6 pcs,45.0,local_vendor,Classic Whole Grain Banana grocery product
+DEMO0185,Premium Fortified Apple,Thela Fresh,Fruits,1 kg,14490.0,metro_feed,Premium Fortified Apple grocery product
+DEMO0186,Daily Low Fat Toothpaste,Deccan Gold,Personal Care,200 g,111.28,thela_direct,Daily Low Fat Toothpaste grocery product
+DEMO0187,Select Unsweetened Dishwash Liquid,Local Farm,Household,250 ml,136.47,local_vendor,Select Unsweetened Dishwash Liquid grocery product
+DEMO0188,Tea,Farm Basket,Beverages,500 g,23712.0,metro_feed,Fresh Long Grain Tea grocery product
+DEMO0189,Value Cold Pressed Coffee,Synthetic Foods,Beverages,100 g,245.96,thela_direct,Value Cold Pressed Coffee grocery product
+DEMO0190,Classic Rich Taste Salt,Green Valley Demo,Staples,1 kg,19.69,local_vendor,Classic Rich Taste Salt grocery product
+DEMO0191,Premium Everyday Sugar,Daily Needs Demo,Staples,5 kg,5440.5,metro_feed,Premium Everyday Sugar grocery product
+DEMO0192,Chana Dal,Thela Fresh,Rice & Dal,500 g,119.18,thela_direct,Daily Natural Chana Dal grocery product
+DEMO0193,Family Pack Harvest Milk,Local Farm,Dairy & Eggs,500 ml,78.0,local_vendor,Family Pack Harvest Milk grocery product
+DEMO0194,SELECT TRADITIONAL CHOCOLATE MILK,Farm Basket,Dairy & Eggs,500 ml,7400.25,metro_feed,Select Traditional Chocolate Milk grocery product
+DEMO0195,Fresh Farmhouse Milk Powder,Synthetic Foods,Dairy & Eggs,1 kg,374.5,thela_direct,
+DEMO0196,Curd,Green Valley Demo,Dairy & Eggs,500 g,57.46,local_vendor,Value Whole Grain Curd grocery product
+DEMO0197,Classic Fortified Paneer,Daily Needs Demo,Dairy & Eggs,1 kg,10260.0,metro_feed,Classic Fortified Paneer grocery product
+DEMO0198,Daily Low Fat Toor Dal,Thela Fresh,Rice & Dal,500 g,167.7,thela_direct,Daily Low Fat Toor Dal grocery product
+DEMO0199,Family Pack Unsweetened Masoor Dal,Godavari Dairy,Rice & Dal,1 kg,89.5,local_vendor,Family Pack Unsweetened Masoor Dal grocery product
+DEMO0200,Rice,Deccan Gold,Rice & Dal,10 kg,7858.5,metro_feed,Select Long Grain Rice grocery product
+DEMO0201,Fresh Cold Pressed Basmati Rice,Farm Basket,Rice & Dal,1 kg,106.15,thela_direct,Fresh Cold Pressed Basmati Rice grocery product
+DEMO0202,Value Rich Taste Atta,Demo Brand,Atta,5 kg,71.5,local_vendor,Value Rich Taste Atta grocery product
+DEMO0203,Classic Everyday Sunflower Oil,Synthetic Foods,Oils & Ghee,500 ml,18837.0,metro_feed,Classic Everyday Sunflower Oil grocery product
+DEMO0204,Groundnut Oil,Daily Needs Demo,Oils & Ghee,1 litre,192.6,thela_direct,Premium Natural Groundnut Oil grocery product
+DEMO0205,Daily Pure Ghee,Thela Select,Oils & Ghee,1 litre,386.75,local_vendor,Daily Pure Ghee grocery product
+DEMO0206,Family Pack Family Choice Shampoo,Thela Fresh,Personal Care,100 ml,16302.0,metro_feed,Family Pack Family Choice Shampoo grocery product
+DEMO0207,Select Harvest Brinjal,Deccan Gold,Vegetables,500 g,27.95,thela_direct,Select Harvest Brinjal grocery product
+DEMO0208,Drumstick,Local Farm,Vegetables,1 kg,26.85,local_vendor,
+DEMO0209,Classic Farmhouse Tomato,Farm Basket,Vegetables,500 g,3868.8,metro_feed,Classic Farmhouse Tomato grocery product
+DEMO0210,Premium Whole Grain Onion,Synthetic Foods,Vegetables,5 kg,45.16,thela_direct,Premium Whole Grain Onion grocery product
+DEMO0211,Daily Fortified Potato,Green Valley Demo,Vegetables,500 g,39.0,local_vendor,Daily Fortified Potato grocery product
+DEMO0212,Banana,Daily Needs Demo,Fruits,12 pcs,6054.75,metro_feed,Family Pack Low Fat Banana grocery product
+DEMO0213,Select Unsweetened Apple,Thela Fresh,Fruits,2 kg,194.74,thela_direct,Select Unsweetened Apple grocery product
+DEMO0214,Fresh Long Grain Toothpaste,Godavari Dairy,Personal Care,100 g,114.92,local_vendor,Fresh Long Grain Toothpaste grocery product
+DEMO0215,Value Cold Pressed Dishwash Liquid,Deccan Gold,Household,500 ml,14079.0,metro_feed,Value Cold Pressed Dishwash Liquid grocery product
+DEMO0216,Tea,Farm Basket,Beverages,1 kg,137.6,thela_direct,Classic Rich Taste Tea grocery product
+DEMO0217,Premium Everyday Coffee,Demo Brand,Beverages,200 g,255.97,local_vendor,Premium Everyday Coffee grocery product
+DEMO0218,Daily Natural Salt,Synthetic Foods,Staples,2 kg,2659.8,metro_feed,Daily Natural Salt grocery product
+DEMO0219,Family Pack Pure Sugar,Daily Needs Demo,Staples,1 kg,43.42,thela_direct,Family Pack Pure Sugar grocery product
+DEMO0220,Chana Dal,Thela Select,Rice & Dal,1 kg,95.0,local_vendor,Fresh Family Choice Chana Dal grocery product
+DEMO0221,Value Farmhouse Milk,Deccan Gold,Dairy & Eggs,1 litre,6210.0,metro_feed,
+DEMO0222,Classic Whole Grain Chocolate Milk,Farm Basket,Dairy & Eggs,1 litre,58.85,thela_direct,Classic Whole Grain Chocolate Milk grocery product
+DEMO0223,Premium Fortified Milk Powder,Demo Brand,Dairy & Eggs,200 g,502.78,local_vendor,Premium Fortified Milk Powder grocery product
+DEMO0224,Curd,Synthetic Foods,Dairy & Eggs,1 kg,4560.0,metro_feed,Daily Low Fat Curd grocery product
+DEMO0225,Family Pack Unsweetened Paneer,Daily Needs Demo,Dairy & Eggs,200 g,100.62,thela_direct,Family Pack Unsweetened Paneer grocery product
+DEMO0226,Select Long Grain Toor Dal,Thela Select,Rice & Dal,1 kg,134.25,local_vendor,Select Long Grain Toor Dal grocery product
+DEMO0227,Fresh Cold Pressed Masoor Dal,Thela Fresh,Rice & Dal,2 kg,12090.0,metro_feed,Fresh Cold Pressed Masoor Dal grocery product
+DEMO0228,Rice,Deccan Gold,Rice & Dal,1 kg,62.73,thela_direct,Value Rich Taste Rice grocery product
+DEMO0229,Classic Everyday Basmati Rice,Local Farm,Rice & Dal,5 kg,143.0,local_vendor,Classic Everyday Basmati Rice grocery product
+DEMO0230,Premium Natural Atta,Farm Basket,Atta,10 kg,7400.25,metro_feed,Premium Natural Atta grocery product
+DEMO0231,Family Pack Pure Sunflower Oil,Synthetic Foods,Oils & Ghee,1 litre,149.8,thela_direct,Family Pack Pure Sunflower Oil grocery product
+DEMO0232,Groundnut Oil,Green Valley Demo,Oils & Ghee,2 litre,258.57,local_vendor,Select Family Choice Groundnut Oil grocery product
+DEMO0233,Fresh Harvest Ghee,Daily Needs Demo,Oils & Ghee,200 ml,51870.0,metro_feed,Fresh Harvest Ghee grocery product
+DEMO0234,Value Organic Shampoo,Thela Fresh,Personal Care,200 ml,122.98,thela_direct,
+DEMO0235,Classic Farmhouse Brinjal,Godavari Dairy,Vegetables,1 kg,22.38,local_vendor,Classic Farmhouse Brinjal grocery product
+DEMO0236,Drumstick,Deccan Gold,Vegetables,250 g,3627.0,metro_feed,Premium Whole Grain Drumstick grocery product
+DEMO0237,Daily Fortified Tomato,Farm Basket,Vegetables,1 kg,30.88,thela_direct,Daily Fortified Tomato grocery product
+DEMO0238,Family Pack Low Fat Onion,Demo Brand,Vegetables,500 g,46.8,local_vendor,Family Pack Low Fat Onion grocery product
+DEMO0239,Select Unsweetened Potato,Synthetic Foods,Vegetables,1 kg,3105.0,metro_feed,Select Unsweetened Potato grocery product
+DEMO0240,Banana,Daily Needs Demo,Fruits,1 kg,48.15,thela_direct,Fresh Long Grain Banana grocery product
+DEMO0241,Value Cold Pressed Apple,Thela Select,Fruits,500 g,201.11,local_vendor,Value Cold Pressed Apple grocery product
+DEMO0242,Premium Rich Taste Toothpaste,Thela Fresh,Personal Care,150 g,11856.0,metro_feed,Premium Rich Taste Toothpaste grocery product
+DEMO0243,Daily Everyday Dishwash Liquid,Deccan Gold,Household,1 litre,81.7,thela_direct,Daily Everyday Dishwash Liquid grocery product
+DEMO0244,Tea,Local Farm,Beverages,250 g,186.16,local_vendor,Family Pack Natural Tea grocery product
+DEMO0245,Select Pure Coffee,Farm Basket,Beverages,500 g,26598.0,metro_feed,Select Pure Coffee grocery product
+DEMO0246,Fresh Family Choice Salt,Synthetic Foods,Staples,500 g,27.6,thela_direct,Fresh Family Choice Salt grocery product
+DEMO0247,Value Traditional Sugar,Green Valley Demo,Staples,2 kg,58.5,local_vendor,
+DEMO0248,Chana Dal,Daily Needs Demo,Rice & Dal,2 kg,12782.25,metro_feed,Classic Organic Chana Dal grocery product
+DEMO0249,Premium Fortified Milk,Deccan Gold,Dairy & Eggs,2 litre,83.46,thela_direct,Premium Fortified Milk grocery product
+DEMO0250,Daily Low Fat Chocolate Milk,Local Farm,Dairy & Eggs,200 ml,79.01,local_vendor,Daily Low Fat Chocolate Milk grocery product
+DEMO0251,Family Pack Unsweetened Milk Powder,Farm Basket,Dairy & Eggs,500 g,51870.0,metro_feed,Family Pack Unsweetened Milk Powder grocery product
+DEMO0252,Curd,Synthetic Foods,Dairy & Eggs,200 g,44.72,thela_direct,Select Long Grain Curd grocery product
+DEMO0253,Value Cold Pressed Paneer,Green Valley Demo,Dairy & Eggs,500 g,104.72,local_vendor,Value Cold Pressed Paneer grocery product
+DEMO0254,Classic Rich Taste Toor Dal,Daily Needs Demo,Rice & Dal,2 kg,18135.0,metro_feed,Classic Rich Taste Toor Dal grocery product
+DEMO0255,Premium Everyday Masoor Dal,Thela Fresh,Rice & Dal,500 g,125.45,thela_direct,Premium Everyday Masoor Dal grocery product
+DEMO0256,Rice,Godavari Dairy,Rice & Dal,5 kg,84.5,local_vendor,Daily Natural Rice grocery product
+DEMO0257,Family Pack Pure Basmati Rice,Deccan Gold,Rice & Dal,10 kg,14800.5,metro_feed,Family Pack Pure Basmati Rice grocery product
+DEMO0258,Select Family Choice Atta,Farm Basket,Atta,1 kg,58.85,thela_direct,Select Family Choice Atta grocery product
+DEMO0259,Fresh Harvest Sunflower Oil,Demo Brand,Oils & Ghee,2 litre,201.11,local_vendor,Fresh Harvest Sunflower Oil grocery product
+DEMO0260,Groundnut Oil,Synthetic Foods,Oils & Ghee,500 ml,26676.0,metro_feed,
+DEMO0261,Classic Farmhouse Ghee,Daily Needs Demo,Oils & Ghee,500 ml,391.3,thela_direct,Classic Farmhouse Ghee grocery product
+DEMO0262,Premium Whole Grain Shampoo,Thela Select,Personal Care,500 ml,127.99,local_vendor,Premium Whole Grain Shampoo grocery product
+DEMO0263,Daily Fortified Brinjal,Thela Fresh,Vegetables,250 g,3022.5,metro_feed,Daily Fortified Brinjal grocery product
+DEMO0264,Drumstick,Deccan Gold,Vegetables,500 g,37.63,thela_direct,Select Low Fat Drumstick grocery product
+DEMO0265,Fresh Unsweetened Tomato,Local Farm,Vegetables,2 kg,41.6,local_vendor,Fresh Unsweetened Tomato grocery product
+DEMO0266,Value Long Grain Onion,Farm Basket,Vegetables,1 kg,3726.0,metro_feed,Value Long Grain Onion grocery product
+DEMO0267,Classic Cold Pressed Potato,Synthetic Foods,Vegetables,5 kg,41.73,thela_direct,Classic Cold Pressed Potato grocery product
+DEMO0268,Banana,Green Valley Demo,Fruits,6 pcs,49.73,local_vendor,Premium Rich Taste Banana grocery product
+DEMO0269,Daily Everyday Apple,Daily Needs Demo,Fruits,1 kg,15960.0,metro_feed,Daily Everyday Apple grocery product
+DEMO0270,Family Pack Natural Toothpaste,Thela Fresh,Personal Care,200 g,89.44,thela_direct,Family Pack Natural Toothpaste grocery product
+DEMO0271,Select Pure Dishwash Liquid,Godavari Dairy,Household,250 ml,110.53,local_vendor,Select Pure Dishwash Liquid grocery product
+DEMO0272,Tea,Deccan Gold,Beverages,500 g,19344.0,metro_feed,Fresh Family Choice Tea grocery product
+DEMO0273,Value Traditional Coffee,Farm Basket,Beverages,100 g,275.99,thela_direct,
+DEMO0274,Classic Organic Salt,Demo Brand,Staples,1 kg,22.0,local_vendor,Classic Organic Salt grocery product
+DEMO0275,Daily Farmhouse Sugar,Synthetic Foods,Staples,5 kg,6054.75,metro_feed,Daily Farmhouse Sugar grocery product
+DEMO0276,Chana Dal,Daily Needs Demo,Rice & Dal,500 g,132.15,thela_direct,Family Pack Whole Grain Chana Dal grocery product
+DEMO0277,Select Unsweetened Milk,Godavari Dairy,Dairy & Eggs,500 ml,86.19,local_vendor,Select Unsweetened Milk grocery product
+DEMO0278,Fresh Long Grain Chocolate Milk,Deccan Gold,Dairy & Eggs,500 ml,8151.0,metro_feed,Fresh Long Grain Chocolate Milk grocery product
+DEMO0279,Value Cold Pressed Milk Powder,Farm Basket,Dairy & Eggs,1 kg,301.0,thela_direct,Value Cold Pressed Milk Powder grocery product
+DEMO0280,Curd,Demo Brand,Dairy & Eggs,500 g,46.54,local_vendor,Classic Rich Taste Curd grocery product
+DEMO0281,Premium Everyday Paneer,Synthetic Foods,Dairy & Eggs,1 kg,8370.0,metro_feed,Premium Everyday Paneer grocery product
+DEMO0282,Daily Natural Toor Dal,Daily Needs Demo,Rice & Dal,500 g,188.18,thela_direct,Daily Natural Toor Dal grocery product
+DEMO0283,Family Pack Pure Masoor Dal,Thela Select,Rice & Dal,1 kg,100.0,local_vendor,Family Pack Pure Masoor Dal grocery product
+DEMO0284,Rice,Thela Fresh,Rice & Dal,10 kg,8745.75,metro_feed,Select Family Choice Rice grocery product
+DEMO0285,Fresh Harvest Basmati Rice,Deccan Gold,Rice & Dal,1 kg,117.7,thela_direct,Fresh Harvest Basmati Rice grocery product
+DEMO0286,Classic Organic Atta,Local Farm,Atta,5 kg,79.01,local_vendor,
+DEMO0287,Premium Farmhouse Sunflower Oil,Farm Basket,Oils & Ghee,500 ml,20748.0,metro_feed,Premium Farmhouse Sunflower Oil grocery product
+DEMO0288,Groundnut Oil,Synthetic Foods,Oils & Ghee,1 litre,154.8,thela_direct,Daily Whole Grain Groundnut Oil grocery product
+DEMO0289,Family Pack Fortified Ghee,Green Valley Demo,Oils & Ghee,1 litre,313.25,local_vendor,Family Pack Fortified Ghee grocery product
+DEMO0290,Select Low Fat Shampoo,Daily Needs Demo,Personal Care,100 ml,13299.0,metro_feed,Select Low Fat Shampoo grocery product
+DEMO0291,FRESH UNSWEETENED BRINJAL,Thela Fresh,Vegetables,500 g,31.36,thela_direct,Fresh Unsweetened Brinjal grocery product
+DEMO0292,Drumstick,Godavari Dairy,Vegetables,1 kg,30.0,local_vendor,Value Long Grain Drumstick grocery product
+DEMO0293,Classic Cold Pressed Tomato,Deccan Gold,Vegetables,500 g,4305.6,metro_feed,Classic Cold Pressed Tomato grocery product
+DEMO0294,Premium Rich Taste Onion,Farm Basket,Vegetables,5 kg,50.08,thela_direct,Premium Rich Taste Onion grocery product
+DEMO0295,Daily Everyday Potato,Demo Brand,Vegetables,500 g,43.09,local_vendor,Daily Everyday Potato grocery product
+DEMO0296,Banana,Synthetic Foods,Fruits,12 pcs,6669.0,metro_feed,Family Pack Natural Banana grocery product
+DEMO0297,Fresh Pure Apple,Daily Needs Demo,Fruits,2 kg,156.52,thela_direct,Fresh Pure Apple grocery product
+DEMO0298,Value Family Choice Toothpaste,Thela Select,Personal Care,100 g,93.08,local_vendor,Value Family Choice Toothpaste grocery product
+DEMO0299,Classic Traditional Dishwash Liquid,Thela Fresh,Household,500 ml,11485.5,metro_feed,
+DEMO0300,Tea,Deccan Gold,Beverages,1 kg,154.4,thela_direct,Premium Organic Tea grocery product
+DEMO0301,Daily Farmhouse Coffee,Local Farm,Beverages,200 g,286.0,local_vendor,Daily Farmhouse Coffee grocery product
+DEMO0302,Family Pack Whole Grain Salt,Farm Basket,Staples,2 kg,2960.1,metro_feed,Family Pack Whole Grain Salt grocery product
+DEMO0303,Select Fortified Sugar,Synthetic Foods,Staples,1 kg,48.15,thela_direct,Select Fortified Sugar grocery product
+DEMO0304,Chana Dal,Green Valley Demo,Rice & Dal,1 kg,104.97,local_vendor,Fresh Low Fat Chana Dal grocery product
+DEMO0305,Value Cold Pressed Milk,Thela Fresh,Dairy & Eggs,1 litre,6840.0,metro_feed,Value Cold Pressed Milk grocery product
+DEMO0306,Classic Rich Taste Chocolate Milk,Deccan Gold,Dairy & Eggs,1 litre,47.3,thela_direct,Classic Rich Taste Chocolate Milk grocery product
+DEMO0307,Premium Everyday Milk Powder,Local Farm,Dairy & Eggs,200 g,407.23,local_vendor,Premium Everyday Milk Powder grocery product
+DEMO0308,Curd,Farm Basket,Dairy & Eggs,1 kg,3720.0,metro_feed,Family Pack Natural Curd grocery product
+DEMO0309,Select Pure Paneer,Synthetic Foods,Dairy & Eggs,200 g,112.91,thela_direct,Select Pure Paneer grocery product
+DEMO0310,Fresh Family Choice Toor Dal,Green Valley Demo,Rice & Dal,1 kg,150.0,local_vendor,Fresh Family Choice Toor Dal grocery product
+DEMO0311,Value Harvest Masoor Dal,Daily Needs Demo,Rice & Dal,2 kg,13455.0,metro_feed,Value Harvest Masoor Dal grocery product
+DEMO0312,Rice,Thela Fresh,Rice & Dal,1 kg,69.55,thela_direct,
+DEMO0313,Premium Farmhouse Basmati Rice,Godavari Dairy,Rice & Dal,5 kg,158.02,local_vendor,Premium Farmhouse Basmati Rice grocery product
+DEMO0314,Daily Whole Grain Atta,Deccan Gold,Atta,10 kg,8151.0,metro_feed,Daily Whole Grain Atta grocery product
+DEMO0315,Family Pack Fortified Sunflower Oil,Farm Basket,Oils & Ghee,1 litre,120.4,thela_direct,Family Pack Fortified Sunflower Oil grocery product
+DEMO0316,Groundnut Oil,Demo Brand,Oils & Ghee,2 litre,209.43,local_vendor,Select Low Fat Groundnut Oil grocery product
+DEMO0317,Fresh Unsweetened Ghee,Synthetic Foods,Oils & Ghee,200 ml,42315.0,metro_feed,Fresh Unsweetened Ghee grocery product
+DEMO0318,Value Long Grain Shampoo,Daily Needs Demo,Personal Care,200 ml,138.0,thela_direct,Value Long Grain Shampoo grocery product
+DEMO0319,Premium Cold Pressed Brinjal,Thela Select,Vegetables,1 kg,25.0,local_vendor,Premium Cold Pressed Brinjal grocery product
+DEMO0320,Drumstick,Thela Fresh,Vegetables,250 g,4036.5,metro_feed,Daily Rich Taste Drumstick grocery product
+DEMO0321,Family Pack Everyday Tomato,Deccan Gold,Vegetables,1 kg,34.24,thela_direct,Family Pack Everyday Tomato grocery product
+DEMO0322,Select Natural Onion,Local Farm,Vegetables,500 g,51.71,local_vendor,Select Natural Onion grocery product
+DEMO0323,Fresh Pure Potato,Farm Basket,Vegetables,1 kg,3420.0,metro_feed,Fresh Pure Potato grocery product
+DEMO0324,Banana,Synthetic Foods,Fruits,1 kg,38.7,thela_direct,Value Family Choice Banana grocery product
+DEMO0325,Classic Traditional Apple,Green Valley Demo,Fruits,500 g,162.89,local_vendor,
+DEMO0326,Premium Organic Toothpaste,Daily Needs Demo,Personal Care,150 g,9672.0,metro_feed,Premium Organic Toothpaste grocery product
+DEMO0327,Daily Farmhouse Dishwash Liquid,Thela Fresh,Household,1 litre,91.67,thela_direct,Daily Farmhouse Dishwash Liquid grocery product
+DEMO0328,Tea,Godavari Dairy,Beverages,250 g,208.0,local_vendor,Family Pack Whole Grain Tea grocery product
+DEMO0329,Select Fortified Coffee,Deccan Gold,Beverages,500 g,29601.0,metro_feed,Select Fortified Coffee grocery product
+DEMO0330,Value Low Fat Salt,Farm Basket,Staples,500 g,30.6,thela_direct,Value Low Fat Salt grocery product
+DEMO0331,Classic Unsweetened Sugar,Demo Brand,Staples,2 kg,64.64,local_vendor,Classic Unsweetened Sugar grocery product
+DEMO0332,Chana Dal,Synthetic Foods,Rice & Dal,2 kg,14079.0,metro_feed,Premium Long Grain Chana Dal grocery product
+DEMO0333,Daily Everyday Milk,Thela Fresh,Dairy & Eggs,2 litre,67.08,thela_direct,Daily Everyday Milk grocery product
+DEMO0334,Family Pack Natural Chocolate Milk,Godavari Dairy,Dairy & Eggs,200 ml,63.99,local_vendor,Family Pack Natural Chocolate Milk grocery product
+DEMO0335,Select Pure Milk Powder,Deccan Gold,Dairy & Eggs,500 g,42315.0,metro_feed,Select Pure Milk Powder grocery product
+DEMO0336,Curd,Farm Basket,Dairy & Eggs,200 g,50.18,thela_direct,Fresh Family Choice Curd grocery product
+DEMO0337,Value Harvest Paneer,Demo Brand,Dairy & Eggs,500 g,117.0,local_vendor,Value Harvest Paneer grocery product
+DEMO0338,Classic Organic Toor Dal,Synthetic Foods,Rice & Dal,2 kg,20182.5,metro_feed,
+DEMO0339,Premium Farmhouse Masoor Dal,Daily Needs Demo,Rice & Dal,500 g,139.1,thela_direct,Premium Farmhouse Masoor Dal grocery product
+DEMO0340,Rice,Thela Select,Rice & Dal,5 kg,93.37,local_vendor,Daily Whole Grain Rice grocery product
+DEMO0341,Select Fortified Basmati Rice,Thela Fresh,Rice & Dal,10 kg,16302.0,metro_feed,Select Fortified Basmati Rice grocery product
+DEMO0342,Fresh Low Fat Atta,Deccan Gold,Atta,1 kg,47.3,thela_direct,Fresh Low Fat Atta grocery product
+DEMO0343,Value Unsweetened Sunflower Oil,Local Farm,Oils & Ghee,2 litre,162.89,local_vendor,Value Unsweetened Sunflower Oil grocery product
+DEMO0344,Groundnut Oil,Farm Basket,Oils & Ghee,500 ml,21762.0,metro_feed,Classic Long Grain Groundnut Oil grocery product
+DEMO0345,Premium Cold Pressed Ghee,Synthetic Foods,Oils & Ghee,500 ml,439.07,thela_direct,Premium Cold Pressed Ghee grocery product
+DEMO0346,Daily Rich Taste Shampoo,Green Valley Demo,Personal Care,500 ml,143.0,local_vendor,Daily Rich Taste Shampoo grocery product
+DEMO0347,Family Pack Everyday Brinjal,Daily Needs Demo,Vegetables,250 g,3363.75,metro_feed,Family Pack Everyday Brinjal grocery product
+DEMO0348,Drumstick,Thela Fresh,Vegetables,500 g,41.73,thela_direct,Select Natural Drumstick grocery product
+DEMO0349,Fresh Pure Tomato,Godavari Dairy,Vegetables,2 kg,45.97,local_vendor,Fresh Pure Tomato grocery product
+DEMO0350,Value Family Choice Onion,Deccan Gold,Vegetables,1 kg,4104.0,metro_feed,Value Family Choice Onion grocery product
+DEMO0351,Classic Traditional Potato,Farm Basket,Vegetables,5 kg,33.54,thela_direct,
+DEMO0352,Banana,Demo Brand,Fruits,6 pcs,40.27,local_vendor,Daily Organic Banana grocery product
+DEMO0353,Family Pack Farmhouse Apple,Synthetic Foods,Fruits,1 kg,13020.0,metro_feed,Family Pack Farmhouse Apple grocery product
+DEMO0354,Select Whole Grain Toothpaste,Daily Needs Demo,Personal Care,200 g,100.36,thela_direct,Select Whole Grain Toothpaste grocery product
+DEMO0355,Fresh Fortified Dishwash Liquid,Thela Select,Household,250 ml,123.5,local_vendor,Fresh Fortified Dishwash Liquid grocery product
+DEMO0356,Tea,Thela Fresh,Beverages,500 g,21528.0,metro_feed,Value Low Fat Tea grocery product
+DEMO0357,Classic Unsweetened Coffee,Deccan Gold,Beverages,100 g,306.02,thela_direct,Classic Unsweetened Coffee grocery product
+DEMO0358,Premium Long Grain Salt,Local Farm,Staples,1 kg,24.31,local_vendor,Premium Long Grain Salt grocery product
+DEMO0359,Daily Cold Pressed Sugar,Farm Basket,Staples,5 kg,6669.0,metro_feed,Daily Cold Pressed Sugar grocery product
+DEMO0360,Chana Dal,Synthetic Foods,Rice & Dal,500 g,106.21,thela_direct,Family Pack Rich Taste Chana Dal grocery product
+DEMO0361,Select Pure Milk,Thela Select,Dairy & Eggs,500 ml,69.81,local_vendor,Select Pure Milk grocery product
+DEMO0362,Fresh Family Choice Chocolate Milk,Thela Fresh,Dairy & Eggs,500 ml,6649.5,metro_feed,Fresh Family Choice Chocolate Milk grocery product
+DEMO0363,Classic Harvest Milk Powder,Deccan Gold,Dairy & Eggs,1 kg,337.75,thela_direct,Classic Harvest Milk Powder grocery product
+DEMO0364,Curd,Local Farm,Dairy & Eggs,500 g,52.0,local_vendor,
+DEMO0365,Daily Farmhouse Paneer,Farm Basket,Dairy & Eggs,1 kg,9315.0,metro_feed,Daily Farmhouse Paneer grocery product
+DEMO0366,Family Pack Whole Grain Toor Dal,Synthetic Foods,Rice & Dal,500 g,208.65,thela_direct,Family Pack Whole Grain Toor Dal grocery product
+DEMO0367,Select Fortified Masoor Dal,Green Valley Demo,Rice & Dal,1 kg,110.5,local_vendor,Select Fortified Masoor Dal grocery product
+DEMO0368,Rice,Daily Needs Demo,Rice & Dal,10 kg,9633.0,metro_feed,Fresh Low Fat Rice grocery product
+DEMO0369,Value Unsweetened Basmati Rice,Thela Fresh,Rice & Dal,1 kg,94.6,thela_direct,Value Unsweetened Basmati Rice grocery product
+DEMO0370,Classic Long Grain Atta,Godavari Dairy,Atta,5 kg,63.99,local_vendor,Classic Long Grain Atta grocery product
+DEMO0371,Premium Cold Pressed Sunflower Oil,Deccan Gold,Oils & Ghee,500 ml,16926.0,metro_feed,Premium Cold Pressed Sunflower Oil grocery product
+DEMO0372,Groundnut Oil,Farm Basket,Oils & Ghee,1 litre,173.7,thela_direct,Daily Rich Taste Groundnut Oil grocery product
+DEMO0373,Family Pack Everyday Ghee,Demo Brand,Oils & Ghee,1 litre,350.0,local_vendor,Family Pack Everyday Ghee grocery product
+DEMO0374,Fresh Natural Shampoo,Synthetic Foods,Personal Care,100 ml,14800.5,metro_feed,Fresh Natural Shampoo grocery product
+DEMO0375,Value Pure Brinjal,Daily Needs Demo,Vegetables,500 g,34.77,thela_direct,Value Pure Brinjal grocery product
+DEMO0376,Drumstick,Thela Select,Vegetables,1 kg,33.15,local_vendor,Classic Family Choice Drumstick grocery product
+DEMO0377,Premium Traditional Tomato,Thela Fresh,Vegetables,500 g,4742.4,metro_feed,
+DEMO0378,Daily Organic Onion,Deccan Gold,Vegetables,5 kg,40.25,thela_direct,Daily Organic Onion grocery product
+DEMO0379,Family Pack Farmhouse Potato,Local Farm,Vegetables,500 g,34.91,local_vendor,Family Pack Farmhouse Potato grocery product
+DEMO0380,Banana,Farm Basket,Fruits,12 pcs,5440.5,metro_feed,Select Whole Grain Banana grocery product
+DEMO0381,Fresh Fortified Apple,Synthetic Foods,Fruits,2 kg,175.63,thela_direct,Fresh Fortified Apple grocery product
+DEMO0382,Value Low Fat Toothpaste,Green Valley Demo,Personal Care,100 g,104.0,local_vendor,Value Low Fat Toothpaste grocery product
+DEMO0383,Classic Unsweetened Dishwash Liquid,Daily Needs Demo,Household,500 ml,12782.25,metro_feed,Classic Unsweetened Dishwash Liquid grocery product
+DEMO0384,Tea,Thela Fresh,Beverages,1 kg,171.2,thela_direct,Premium Long Grain Tea grocery product
+DEMO0385,Family Pack Cold Pressed Coffee,Godavari Dairy,Beverages,200 g,316.03,local_vendor,Family Pack Cold Pressed Coffee grocery product
+DEMO0386,Select Rich Taste Salt,Deccan Gold,Staples,2 kg,3260.4,metro_feed,Select Rich Taste Salt grocery product
+DEMO0387,Fresh Everyday Sugar,Farm Basket,Staples,1 kg,38.7,thela_direct,Fresh Everyday Sugar grocery product
+DEMO0388,CHANA DAL,Demo Brand,Rice & Dal,1 kg,85.03,local_vendor,Value Natural Chana Dal grocery product
+DEMO0389,Classic Harvest Milk,Daily Needs Demo,Dairy & Eggs,1 litre,5580.0,metro_feed,Classic Harvest Milk grocery product
+DEMO0390,Premium Organic Chocolate Milk,Thela Fresh,Dairy & Eggs,1 litre,53.07,thela_direct,
+DEMO0391,Daily Farmhouse Milk Powder,Godavari Dairy,Dairy & Eggs,200 g,455.0,local_vendor,Daily Farmhouse Milk Powder grocery product
+DEMO0392,Curd,Deccan Gold,Dairy & Eggs,1 kg,4140.0,metro_feed,Family Pack Whole Grain Curd grocery product
+DEMO0393,Select Fortified Paneer,Farm Basket,Dairy & Eggs,200 g,125.19,thela_direct,Select Fortified Paneer grocery product
+DEMO0394,Fresh Low Fat Toor Dal,Demo Brand,Rice & Dal,1 kg,165.75,local_vendor,Fresh Low Fat Toor Dal grocery product
+DEMO0395,Value Unsweetened Masoor Dal,Synthetic Foods,Rice & Dal,2 kg,14820.0,metro_feed,Value Unsweetened Masoor Dal grocery product
+DEMO0396,Rice,Daily Needs Demo,Rice & Dal,1 kg,55.9,thela_direct,Premium Long Grain Rice grocery product
+DEMO0397,Daily Cold Pressed Basmati Rice,Thela Select,Rice & Dal,5 kg,127.99,local_vendor,Daily Cold Pressed Basmati Rice grocery product
+DEMO0398,Family Pack Rich Taste Atta,Thela Fresh,Atta,10 kg,6649.5,metro_feed,Family Pack Rich Taste Atta grocery product
+DEMO0399,Select Everyday Sunflower Oil,Deccan Gold,Oils & Ghee,1 litre,135.1,thela_direct,Select Everyday Sunflower Oil grocery product
+DEMO0400,Groundnut Oil,Local Farm,Oils & Ghee,2 litre,234.0,local_vendor,Fresh Natural Groundnut Oil grocery product
+DEMO0401,Value Pure Ghee,Farm Basket,Oils & Ghee,200 ml,47092.5,metro_feed,Value Pure Ghee grocery product
+DEMO0402,Classic Family Choice Shampoo,Synthetic Foods,Personal Care,200 ml,153.01,thela_direct,Classic Family Choice Shampoo grocery product
+DEMO0403,Premium Traditional Brinjal,Green Valley Demo,Vegetables,1 kg,27.62,local_vendor,
+DEMO0404,Drumstick,Daily Needs Demo,Vegetables,250 g,4446.0,metro_feed,Daily Organic Drumstick grocery product
+DEMO0405,Family Pack Farmhouse Tomato,Thela Fresh,Vegetables,1 kg,27.52,thela_direct,Family Pack Farmhouse Tomato grocery product
+DEMO0406,Select Whole Grain Onion,Godavari Dairy,Vegetables,500 g,41.89,local_vendor,Select Whole Grain Onion grocery product
+DEMO0407,Value Fortified Potato,Deccan Gold,Vegetables,1 kg,2790.0,metro_feed,Value Fortified Potato grocery product
+DEMO0408,Banana,Farm Basket,Fruits,1 kg,43.42,thela_direct,Classic Low Fat Banana grocery product
+DEMO0409,Premium Unsweetened Apple,Demo Brand,Fruits,500 g,182.0,local_vendor,Premium Unsweetened Apple grocery product
+DEMO0410,Daily Long Grain Toothpaste,Synthetic Foods,Personal Care,150 g,10764.0,metro_feed,Daily Long Grain Toothpaste grocery product
+DEMO0411,Family Pack Cold Pressed Dishwash Liquid,Daily Needs Demo,Household,1 litre,101.65,thela_direct,Family Pack Cold Pressed Dishwash Liquid grocery product
+DEMO0412,Tea,Thela Select,Beverages,250 g,229.84,local_vendor,Select Rich Taste Tea grocery product
+DEMO0413,Fresh Everyday Coffee,Thela Fresh,Beverages,500 g,32604.0,metro_feed,Fresh Everyday Coffee grocery product
+DEMO0414,Value Natural Salt,Deccan Gold,Staples,500 g,24.6,thela_direct,Value Natural Salt grocery product
+DEMO0415,Classic Pure Sugar,Local Farm,Staples,2 kg,52.36,local_vendor,Classic Pure Sugar grocery product
+DEMO0416,Chana Dal,Farm Basket,Rice & Dal,2 kg,11485.5,metro_feed,
+DEMO0417,Daily Farmhouse Milk,Daily Needs Demo,Dairy & Eggs,2 litre,75.27,thela_direct,Daily Farmhouse Milk grocery product
+DEMO0418,Select Whole Grain Chocolate Milk,Thela Select,Dairy & Eggs,200 ml,71.5,local_vendor,Select Whole Grain Chocolate Milk grocery product
+DEMO0419,Fresh Fortified Milk Powder,Thela Fresh,Dairy & Eggs,500 g,47092.5,metro_feed,Fresh Fortified Milk Powder grocery product
+DEMO0420,Curd,Deccan Gold,Dairy & Eggs,200 g,55.64,thela_direct,Value Low Fat Curd grocery product
+DEMO0421,Classic Unsweetened Paneer,Local Farm,Dairy & Eggs,500 g,129.28,local_vendor,Classic Unsweetened Paneer grocery product
+DEMO0422,Premium Long Grain Toor Dal,Farm Basket,Rice & Dal,2 kg,22230.0,metro_feed,Premium Long Grain Toor Dal grocery product
+DEMO0423,Daily Cold Pressed Masoor Dal,Synthetic Foods,Rice & Dal,500 g,111.8,thela_direct,Daily Cold Pressed Masoor Dal grocery product
+DEMO0424,Rice,Green Valley Demo,Rice & Dal,5 kg,75.63,local_vendor,Family Pack Rich Taste Rice grocery product
+DEMO0425,Select Everyday Basmati Rice,Daily Needs Demo,Rice & Dal,10 kg,13299.0,metro_feed,Select Everyday Basmati Rice grocery product
+DEMO0426,Fresh Natural Atta,Thela Fresh,Atta,1 kg,53.07,thela_direct,Fresh Natural Atta grocery product
+DEMO0427,Value Pure Sunflower Oil,Godavari Dairy,Oils & Ghee,2 litre,182.0,local_vendor,Value Pure Sunflower Oil grocery product
+DEMO0428,Groundnut Oil,Deccan Gold,Oils & Ghee,500 ml,24219.0,metro_feed,Classic Family Choice Groundnut Oil grocery product
+DEMO0429,Daily Traditional Ghee,Farm Basket,Oils & Ghee,500 ml,486.85,thela_direct,
+DEMO0430,Family Pack Organic Shampoo,Demo Brand,Personal Care,500 ml,158.02,local_vendor,Family Pack Organic Shampoo grocery product
+DEMO0431,Select Farmhouse Brinjal,Synthetic Foods,Vegetables,250 g,3705.0,metro_feed,Select Farmhouse Brinjal grocery product
+DEMO0432,Drumstick,Daily Needs Demo,Vegetables,500 g,33.54,thela_direct,Fresh Whole Grain Drumstick grocery product
+DEMO0433,Value Fortified Tomato,Thela Select,Vegetables,2 kg,37.23,local_vendor,Value Fortified Tomato grocery product
+DEMO0434,Classic Low Fat Onion,Thela Fresh,Vegetables,1 kg,3348.0,metro_feed,Classic Low Fat Onion grocery product
+DEMO0435,Premium Unsweetened Potato,Deccan Gold,Vegetables,5 kg,37.63,thela_direct,Premium Unsweetened Potato grocery product
+DEMO0436,Banana,Local Farm,Fruits,6 pcs,45.0,local_vendor,Daily Long Grain Banana grocery product
+DEMO0437,Family Pack Cold Pressed Apple,Farm Basket,Fruits,1 kg,14490.0,metro_feed,Family Pack Cold Pressed Apple grocery product
+DEMO0438,Select Rich Taste Toothpaste,Synthetic Foods,Personal Care,200 g,111.28,thela_direct,Select Rich Taste Toothpaste grocery product
+DEMO0439,Fresh Everyday Dishwash Liquid,Green Valley Demo,Household,250 ml,136.47,local_vendor,Fresh Everyday Dishwash Liquid grocery product
+DEMO0440,Tea,Daily Needs Demo,Beverages,500 g,23712.0,metro_feed,Classic Natural Tea grocery product
+DEMO0441,Premium Pure Coffee,Thela Fresh,Beverages,100 g,245.96,thela_direct,Premium Pure Coffee grocery product
+DEMO0442,Daily Harvest Salt,Godavari Dairy,Staples,1 kg,19.69,local_vendor,
+DEMO0443,Family Pack Traditional Sugar,Deccan Gold,Staples,5 kg,5440.5,metro_feed,Family Pack Traditional Sugar grocery product
+DEMO0444,Chana Dal,Farm Basket,Rice & Dal,500 g,119.18,thela_direct,Select Organic Chana Dal grocery product
+DEMO0445,Fresh Fortified Milk,Green Valley Demo,Dairy & Eggs,500 ml,78.0,local_vendor,Fresh Fortified Milk grocery product
+DEMO0446,Value Low Fat Chocolate Milk,Daily Needs Demo,Dairy & Eggs,500 ml,7400.25,metro_feed,Value Low Fat Chocolate Milk grocery product
+DEMO0447,Classic Unsweetened Milk Powder,Thela Fresh,Dairy & Eggs,1 kg,374.5,thela_direct,Classic Unsweetened Milk Powder grocery product
+DEMO0448,Daily Cold Pressed Paneer,Deccan Gold,Dairy & Eggs,1 kg,10260.0,metro_feed,Daily Cold Pressed Paneer grocery product
+DEMO0449,Family Pack Rich Taste Toor Dal,Farm Basket,Rice & Dal,500 g,167.7,thela_direct,Family Pack Rich Taste Toor Dal grocery product
+DEMO0450,Fresh Everyday Masoor Dal,Demo Brand,Rice & Dal,1 kg,89.5,local_vendor,Fresh Everyday Masoor Dal grocery product
+DEMO0451,Classic Pure Basmati Rice,Daily Needs Demo,Rice & Dal,1 kg,106.15,thela_direct,Classic Pure Basmati Rice grocery product
+DEMO0452,Premium Family Choice Atta,Thela Select,Atta,5 kg,71.5,local_vendor,Premium Family Choice Atta grocery product
+DEMO0453,Daily Traditional Sunflower Oil,Thela Fresh,Oils & Ghee,500 ml,18837.0,metro_feed,
+DEMO0454,Select Farmhouse Ghee,Local Farm,Oils & Ghee,1 litre,386.75,local_vendor,Select Farmhouse Ghee grocery product
+DEMO0455,Fresh Whole Grain Shampoo,Farm Basket,Personal Care,100 ml,16302.0,metro_feed,Fresh Whole Grain Shampoo grocery product
+DEMO0456,Value Fortified Brinjal,Synthetic Foods,Vegetables,500 g,27.95,thela_direct,Value Fortified Brinjal grocery product
+DEMO0457,Premium Unsweetened Tomato,Daily Needs Demo,Vegetables,500 g,3868.8,metro_feed,Premium Unsweetened Tomato grocery product
+DEMO0458,Family Pack Long Grain Onion,Thela Fresh,Vegetables,5 kg,45.16,thela_direct,Family Pack Long Grain Onion grocery product
+DEMO0459,Select Cold Pressed Potato,Godavari Dairy,Vegetables,500 g,39.0,local_vendor,Select Cold Pressed Potato grocery product
+DEMO0460,Value Everyday Apple,Farm Basket,Fruits,2 kg,194.74,thela_direct,Value Everyday Apple grocery product
+DEMO0461,Classic Natural Toothpaste,Demo Brand,Personal Care,100 g,114.92,local_vendor,Classic Natural Toothpaste grocery product
+DEMO0462,Premium Pure Dishwash Liquid,Synthetic Foods,Household,500 ml,14079.0,metro_feed,Premium Pure Dishwash Liquid grocery product
+DEMO0463,Family Pack Traditional Coffee,Thela Select,Beverages,200 g,255.97,local_vendor,Family Pack Traditional Coffee grocery product
+DEMO0464,Select Organic Salt,Thela Fresh,Staples,2 kg,2659.8,metro_feed,Select Organic Salt grocery product
+DEMO0465,Fresh Farmhouse Sugar,Deccan Gold,Staples,1 kg,43.42,thela_direct,Fresh Farmhouse Sugar grocery product
+DEMO0466,Premium Unsweetened Milk,Synthetic Foods,Dairy & Eggs,1 litre,6210.0,metro_feed,Premium Unsweetened Milk grocery product
+DEMO0467,Daily Long Grain Chocolate Milk,Daily Needs Demo,Dairy & Eggs,1 litre,58.85,thela_direct,Daily Long Grain Chocolate Milk grocery product
+DEMO0468,Family Pack Cold Pressed Milk Powder,Thela Select,Dairy & Eggs,200 g,502.78,local_vendor,Family Pack Cold Pressed Milk Powder grocery product
+DEMO0469,Fresh Everyday Paneer,Deccan Gold,Dairy & Eggs,200 g,100.62,thela_direct,Fresh Everyday Paneer grocery product
+DEMO0470,Value Natural Toor Dal,Local Farm,Rice & Dal,1 kg,134.25,local_vendor,Value Natural Toor Dal grocery product
+DEMO0471,Classic Pure Masoor Dal,Farm Basket,Rice & Dal,2 kg,12090.0,metro_feed,Classic Pure Masoor Dal grocery product
+DEMO0472,Daily Traditional Basmati Rice,Green Valley Demo,Rice & Dal,5 kg,143.0,local_vendor,
+DEMO0473,Family Pack Organic Atta,Daily Needs Demo,Atta,10 kg,7400.25,metro_feed,Family Pack Organic Atta grocery product
+DEMO0474,Select Farmhouse Sunflower Oil,Thela Fresh,Oils & Ghee,1 litre,149.8,thela_direct,Select Farmhouse Sunflower Oil grocery product
+DEMO0475,CLASSIC FORTIFIED GHEE,Deccan Gold,Oils & Ghee,200 ml,51870.0,metro_feed,Classic Fortified Ghee grocery product
+DEMO0476,Premium Low Fat Shampoo,Farm Basket,Personal Care,200 ml,122.98,thela_direct,Premium Low Fat Shampoo grocery product
+DEMO0477,Daily Unsweetened Brinjal,Demo Brand,Vegetables,1 kg,22.38,local_vendor,Daily Unsweetened Brinjal grocery product
+DEMO0478,Select Cold Pressed Tomato,Daily Needs Demo,Vegetables,1 kg,30.88,thela_direct,Select Cold Pressed Tomato grocery product
+DEMO0479,Fresh Rich Taste Onion,Thela Select,Vegetables,500 g,46.8,local_vendor,Fresh Rich Taste Onion grocery product
+DEMO0480,Value Everyday Potato,Thela Fresh,Vegetables,1 kg,3105.0,metro_feed,Value Everyday Potato grocery product
+DEMO0481,Premium Pure Apple,Local Farm,Fruits,500 g,201.11,local_vendor,Premium Pure Apple grocery product
+DEMO0482,Daily Harvest Toothpaste,Farm Basket,Personal Care,150 g,11856.0,metro_feed,
+DEMO0483,Select Traditional Dishwash Liquid,Synthetic Foods,Household,1 litre,81.7,thela_direct,Select Traditional Dishwash Liquid grocery product
+DEMO0484,Value Farmhouse Coffee,Daily Needs Demo,Beverages,500 g,26598.0,metro_feed,Value Farmhouse Coffee grocery product
+DEMO0485,Classic Whole Grain Salt,Thela Fresh,Staples,500 g,27.6,thela_direct,Classic Whole Grain Salt grocery product
+DEMO0486,Premium Fortified Sugar,Godavari Dairy,Staples,2 kg,58.5,local_vendor,Premium Fortified Sugar grocery product
+DEMO0487,Family Pack Cold Pressed Milk,Synthetic Foods,Dairy & Eggs,2 litre,83.46,thela_direct,Family Pack Cold Pressed Milk grocery product
+DEMO0488,Select Rich Taste Chocolate Milk,Green Valley Demo,Dairy & Eggs,200 ml,79.01,local_vendor,Select Rich Taste Chocolate Milk grocery product
+DEMO0489,Fresh Everyday Milk Powder,Daily Needs Demo,Dairy & Eggs,500 g,51870.0,metro_feed,Fresh Everyday Milk Powder grocery product
+DEMO0490,Classic Pure Paneer,Godavari Dairy,Dairy & Eggs,500 g,104.72,local_vendor,Classic Pure Paneer grocery product
+DEMO0491,Daily Family Choice Toor Dal,Deccan Gold,Rice & Dal,2 kg,18135.0,metro_feed,Daily Family Choice Toor Dal grocery product
+DEMO0492,Family Pack Traditional Masoor Dal,Farm Basket,Rice & Dal,500 g,125.45,thela_direct,
+DEMO0493,Fresh Farmhouse Basmati Rice,Synthetic Foods,Rice & Dal,10 kg,14800.5,metro_feed,Fresh Farmhouse Basmati Rice grocery product
+DEMO0494,Value Whole Grain Atta,Daily Needs Demo,Atta,1 kg,58.85,thela_direct,Value Whole Grain Atta grocery product
+DEMO0495,Classic Fortified Sunflower Oil,Thela Select,Oils & Ghee,2 litre,201.11,local_vendor,Classic Fortified Sunflower Oil grocery product
+DEMO0496,Daily Unsweetened Ghee,Deccan Gold,Oils & Ghee,500 ml,391.3,thela_direct,Daily Unsweetened Ghee grocery product
+DEMO0497,Family Pack Long Grain Shampoo,Local Farm,Personal Care,500 ml,127.99,local_vendor,Family Pack Long Grain Shampoo grocery product
+DEMO0498,Select Cold Pressed Brinjal,Farm Basket,Vegetables,250 g,3022.5,metro_feed,Select Cold Pressed Brinjal grocery product
+DEMO0499,Classic Everyday Tomato,Green Valley Demo,Vegetables,2 kg,41.6,local_vendor,Classic Everyday Tomato grocery product
+DEMO0500,Premium Natural Onion,Daily Needs Demo,Vegetables,1 kg,3726.0,metro_feed,Premium Natural Onion grocery product
+DEMO0501,Daily Pure Potato,Thela Fresh,Vegetables,5 kg,41.73,thela_direct,Daily Pure Potato grocery product
+DEMO0502,Select Traditional Apple,Deccan Gold,Fruits,1 kg,15960.0,metro_feed,Select Traditional Apple grocery product
+DEMO0503,Fresh Organic Toothpaste,Farm Basket,Personal Care,200 g,89.44,thela_direct,Fresh Organic Toothpaste grocery product
+DEMO0504,Value Farmhouse Dishwash Liquid,Demo Brand,Household,250 ml,110.53,local_vendor,Value Farmhouse Dishwash Liquid grocery product
+DEMO0505,Premium Fortified Coffee,Daily Needs Demo,Beverages,100 g,275.99,thela_direct,Premium Fortified Coffee grocery product
+DEMO0506,Daily Low Fat Salt,Thela Select,Staples,1 kg,22.0,local_vendor,Daily Low Fat Salt grocery product
+DEMO0507,Family Pack Unsweetened Sugar,Thela Fresh,Staples,5 kg,6054.75,metro_feed,Family Pack Unsweetened Sugar grocery product
+DEMO0508,Value Everyday Milk,Demo Brand,Dairy & Eggs,500 ml,86.19,local_vendor,Value Everyday Milk grocery product
+DEMO0509,Classic Natural Chocolate Milk,Synthetic Foods,Dairy & Eggs,500 ml,8151.0,metro_feed,Classic Natural Chocolate Milk grocery product
+DEMO0510,Premium Pure Milk Powder,Daily Needs Demo,Dairy & Eggs,1 kg,301.0,thela_direct,Premium Pure Milk Powder grocery product
+DEMO0511,Family Pack Traditional Paneer,Thela Fresh,Dairy & Eggs,1 kg,8370.0,metro_feed,
+DEMO0512,Select Organic Toor Dal,Deccan Gold,Rice & Dal,500 g,188.18,thela_direct,Select Organic Toor Dal grocery product
+DEMO0513,Fresh Farmhouse Masoor Dal,Local Farm,Rice & Dal,1 kg,100.0,local_vendor,Fresh Farmhouse Masoor Dal grocery product
+DEMO0514,Classic Fortified Basmati Rice,Synthetic Foods,Rice & Dal,1 kg,117.7,thela_direct,Classic Fortified Basmati Rice grocery product
+DEMO0515,Premium Low Fat Atta,Green Valley Demo,Atta,5 kg,79.01,local_vendor,Premium Low Fat Atta grocery product
+DEMO0516,Family Pack Unsweetened Sunflower Oil,Daily Needs Demo,Oils & Ghee,500 ml,20748.0,metro_feed,Family Pack Unsweetened Sunflower Oil grocery product
+DEMO0517,Fresh Cold Pressed Ghee,Godavari Dairy,Oils & Ghee,1 litre,313.25,local_vendor,Fresh Cold Pressed Ghee grocery product
+DEMO0518,Value Rich Taste Shampoo,Deccan Gold,Personal Care,100 ml,13299.0,metro_feed,Value Rich Taste Shampoo grocery product
+DEMO0519,Classic Everyday Brinjal,Farm Basket,Vegetables,500 g,31.36,thela_direct,Classic Everyday Brinjal grocery product
+DEMO0520,Daily Pure Tomato,Synthetic Foods,Vegetables,500 g,4305.6,metro_feed,Daily Pure Tomato grocery product
+DEMO0521,Family Pack Harvest Onion,Daily Needs Demo,Vegetables,5 kg,50.08,thela_direct,
+DEMO0522,Select Traditional Potato,Thela Select,Vegetables,500 g,43.09,local_vendor,Select Traditional Potato grocery product
+DEMO0523,Value Farmhouse Apple,Deccan Gold,Fruits,2 kg,156.52,thela_direct,Value Farmhouse Apple grocery product
+DEMO0524,Premium Whole Grain Toothpaste,Local Farm,Personal Care,100 g,93.08,local_vendor,Premium Whole Grain Toothpaste grocery product
+DEMO0525,Daily Fortified Dishwash Liquid,Farm Basket,Household,500 ml,11485.5,metro_feed,Daily Fortified Dishwash Liquid grocery product
+DEMO0526,Select Unsweetened Coffee,Green Valley Demo,Beverages,200 g,286.0,local_vendor,Select Unsweetened Coffee grocery product
+DEMO0527,Fresh Long Grain Salt,Daily Needs Demo,Staples,2 kg,2960.1,metro_feed,Fresh Long Grain Salt grocery product
+DEMO0528,Value Cold Pressed Sugar,Thela Fresh,Staples,1 kg,48.15,thela_direct,Value Cold Pressed Sugar grocery product
+DEMO0529,Premium Pure Milk,Farm Basket,Dairy & Eggs,1 litre,6840.0,metro_feed,Premium Pure Milk grocery product
+DEMO0530,Daily Family Choice Chocolate Milk,Synthetic Foods,Dairy & Eggs,1 litre,47.3,thela_direct,Daily Family Choice Chocolate Milk grocery product
+DEMO0531,Family Pack Traditional Milk Powder,Green Valley Demo,Dairy & Eggs,200 g,407.23,local_vendor,
+DEMO0532,Value Farmhouse Paneer,Thela Fresh,Dairy & Eggs,200 g,112.91,thela_direct,Value Farmhouse Paneer grocery product
+DEMO0533,Classic Whole Grain Toor Dal,Godavari Dairy,Rice & Dal,1 kg,150.0,local_vendor,Classic Whole Grain Toor Dal grocery product
+DEMO0534,Premium Fortified Masoor Dal,Deccan Gold,Rice & Dal,2 kg,13455.0,metro_feed,Premium Fortified Masoor Dal grocery product
+DEMO0535,Family Pack Unsweetened Basmati Rice,Demo Brand,Rice & Dal,5 kg,158.02,local_vendor,Family Pack Unsweetened Basmati Rice grocery product
+DEMO0536,Select Long Grain Atta,Synthetic Foods,Atta,10 kg,8151.0,metro_feed,Select Long Grain Atta grocery product
+DEMO0537,Fresh Cold Pressed Sunflower Oil,Daily Needs Demo,Oils & Ghee,1 litre,120.4,thela_direct,Fresh Cold Pressed Sunflower Oil grocery product
+DEMO0538,Classic Everyday Ghee,Thela Fresh,Oils & Ghee,200 ml,42315.0,metro_feed,Classic Everyday Ghee grocery product
+DEMO0539,Premium Natural Shampoo,Deccan Gold,Personal Care,200 ml,138.0,thela_direct,Premium Natural Shampoo grocery product
+DEMO0540,Daily Pure Brinjal,Local Farm,Vegetables,1 kg,25.0,local_vendor,Daily Pure Brinjal grocery product
+DEMO0541,Fresh Traditional Tomato,Synthetic Foods,Vegetables,1 kg,34.24,thela_direct,Fresh Traditional Tomato grocery product
+DEMO0542,Value Organic Onion,Green Valley Demo,Vegetables,500 g,51.71,local_vendor,Value Organic Onion grocery product
+DEMO0543,Classic Farmhouse Potato,Daily Needs Demo,Vegetables,1 kg,3420.0,metro_feed,Classic Farmhouse Potato grocery product
+DEMO0544,Daily Fortified Apple,Godavari Dairy,Fruits,500 g,162.89,local_vendor,Daily Fortified Apple grocery product
+DEMO0545,Family Pack Low Fat Toothpaste,Deccan Gold,Personal Care,150 g,9672.0,metro_feed,Family Pack Low Fat Toothpaste grocery product
+DEMO0546,Select Unsweetened Dishwash Liquid,Farm Basket,Household,1 litre,91.67,thela_direct,Select Unsweetened Dishwash Liquid grocery product
+DEMO0547,Value Cold Pressed Coffee,Synthetic Foods,Beverages,500 g,29601.0,metro_feed,Value Cold Pressed Coffee grocery product
+DEMO0548,CLASSIC RICH TASTE SALT,Daily Needs Demo,Staples,500 g,30.6,thela_direct,Classic Rich Taste Salt grocery product
+DEMO0549,Daily Everyday Sugar,Thela Select,Staples,2 kg,64.64,local_vendor,Daily Everyday Sugar grocery product
+DEMO0550,Select Traditional Milk,Farm Basket,Dairy & Eggs,2 litre,67.08,thela_direct,
+DEMO0551,Fresh Organic Chocolate Milk,Demo Brand,Dairy & Eggs,200 ml,63.99,local_vendor,Fresh Organic Chocolate Milk grocery product
+DEMO0552,Value Farmhouse Milk Powder,Synthetic Foods,Dairy & Eggs,500 g,42315.0,metro_feed,Value Farmhouse Milk Powder grocery product
+DEMO0553,Premium Fortified Paneer,Thela Select,Dairy & Eggs,500 g,117.0,local_vendor,Premium Fortified Paneer grocery product
+DEMO0554,Daily Low Fat Toor Dal,Thela Fresh,Rice & Dal,2 kg,20182.5,metro_feed,Daily Low Fat Toor Dal grocery product
+DEMO0555,Family Pack Unsweetened Masoor Dal,Deccan Gold,Rice & Dal,500 g,139.1,thela_direct,Family Pack Unsweetened Masoor Dal grocery product
+DEMO0556,Fresh Cold Pressed Basmati Rice,Farm Basket,Rice & Dal,10 kg,16302.0,metro_feed,Fresh Cold Pressed Basmati Rice grocery product
+DEMO0557,Classic Rich Taste Atta,Synthetic Foods,Atta,1 kg,47.3,thela_direct,Classic Rich Taste Atta grocery product
+DEMO0558,Premium Everyday Sunflower Oil,Green Valley Demo,Oils & Ghee,2 litre,162.89,local_vendor,Premium Everyday Sunflower Oil grocery product
+DEMO0559,Family Pack Pure Ghee,Thela Fresh,Oils & Ghee,500 ml,439.07,thela_direct,Family Pack Pure Ghee grocery product
+DEMO0560,Select Harvest Shampoo,Godavari Dairy,Personal Care,500 ml,143.0,local_vendor,
+DEMO0561,Fresh Traditional Brinjal,Deccan Gold,Vegetables,250 g,3363.75,metro_feed,Fresh Traditional Brinjal grocery product
+DEMO0562,Classic Farmhouse Tomato,Demo Brand,Vegetables,2 kg,45.97,local_vendor,Classic Farmhouse Tomato grocery product
+DEMO0563,Premium Whole Grain Onion,Synthetic Foods,Vegetables,1 kg,4104.0,metro_feed,Premium Whole Grain Onion grocery product
+DEMO0564,Daily Fortified Potato,Daily Needs Demo,Vegetables,5 kg,33.54,thela_direct,Daily Fortified Potato grocery product
+DEMO0565,Fresh Unsweetened Apple,Thela Fresh,Fruits,1 kg,13020.0,metro_feed,Fresh Unsweetened Apple grocery product
+DEMO0566,Value Long Grain Toothpaste,Deccan Gold,Personal Care,200 g,100.36,thela_direct,Value Long Grain Toothpaste grocery product
+DEMO0567,Classic Cold Pressed Dishwash Liquid,Local Farm,Household,250 ml,123.5,local_vendor,Classic Cold Pressed Dishwash Liquid grocery product
+DEMO0568,Daily Everyday Coffee,Synthetic Foods,Beverages,100 g,306.02,thela_direct,Daily Everyday Coffee grocery product
+DEMO0569,Family Pack Natural Salt,Green Valley Demo,Staples,1 kg,24.31,local_vendor,Family Pack Natural Salt grocery product
+DEMO0570,Select Family Choice Sugar,Daily Needs Demo,Staples,5 kg,6669.0,metro_feed,
+DEMO0571,Value Farmhouse Milk,Local Farm,Dairy & Eggs,500 ml,69.81,local_vendor,Value Farmhouse Milk grocery product
+DEMO0572,Classic Whole Grain Chocolate Milk,Farm Basket,Dairy & Eggs,500 ml,6649.5,metro_feed,Classic Whole Grain Chocolate Milk grocery product
+DEMO0573,Premium Fortified Milk Powder,Synthetic Foods,Dairy & Eggs,1 kg,337.75,thela_direct,Premium Fortified Milk Powder grocery product
+DEMO0574,Select Unsweetened Paneer,Daily Needs Demo,Dairy & Eggs,1 kg,9315.0,metro_feed,Select Unsweetened Paneer grocery product
+DEMO0575,Fresh Long Grain Toor Dal,Thela Fresh,Rice & Dal,500 g,208.65,thela_direct,Fresh Long Grain Toor Dal grocery product
+DEMO0576,Value Cold Pressed Masoor Dal,Godavari Dairy,Rice & Dal,1 kg,110.5,local_vendor,Value Cold Pressed Masoor Dal grocery product
+DEMO0577,Premium Everyday Basmati Rice,Farm Basket,Rice & Dal,1 kg,94.6,thela_direct,Premium Everyday Basmati Rice grocery product
+DEMO0578,Daily Natural Atta,Demo Brand,Atta,5 kg,63.99,local_vendor,Daily Natural Atta grocery product
+DEMO0579,Family Pack Pure Sunflower Oil,Synthetic Foods,Oils & Ghee,500 ml,16926.0,metro_feed,Family Pack Pure Sunflower Oil grocery product
+DEMO0580,Fresh Traditional Ghee,Thela Select,Oils & Ghee,1 litre,350.0,local_vendor,Fresh Traditional Ghee grocery product
+DEMO0581,Value Organic Shampoo,Thela Fresh,Personal Care,100 ml,14800.5,metro_feed,Value Organic Shampoo grocery product
+DEMO0582,Premium Farmhouse Brinjal,Deccan Gold,Vegetables,500 g,34.77,thela_direct,Premium Farmhouse Brinjal grocery product
+DEMO0583,Family Pack Fortified Tomato,Farm Basket,Vegetables,500 g,4742.4,metro_feed,Family Pack Fortified Tomato grocery product
+DEMO0584,Select Low Fat Onion,Synthetic Foods,Vegetables,5 kg,40.25,thela_direct,Select Low Fat Onion grocery product
+DEMO0585,Fresh Unsweetened Potato,Green Valley Demo,Vegetables,500 g,34.91,local_vendor,Fresh Unsweetened Potato grocery product
+DEMO0586,Classic Cold Pressed Apple,Thela Fresh,Fruits,2 kg,175.63,thela_direct,Classic Cold Pressed Apple grocery product
+DEMO0587,Premium Rich Taste Toothpaste,Godavari Dairy,Personal Care,100 g,104.0,local_vendor,Premium Rich Taste Toothpaste grocery product
+DEMO0588,Daily Everyday Dishwash Liquid,Deccan Gold,Household,500 ml,12782.25,metro_feed,Daily Everyday Dishwash Liquid grocery product
+DEMO0589,Select Family Choice Coffee,Demo Brand,Beverages,200 g,316.03,local_vendor,
+DEMO0590,Value Harvest Salt,Synthetic Foods,Staples,2 kg,3260.4,metro_feed,Value Harvest Salt grocery product
+DEMO0591,Classic Traditional Sugar,Daily Needs Demo,Staples,1 kg,38.7,thela_direct,Classic Traditional Sugar grocery product
+DEMO0592,Daily Fortified Milk,Deccan Gold,Dairy & Eggs,1 litre,5580.0,metro_feed,Daily Fortified Milk grocery product
+DEMO0593,Family Pack Low Fat Chocolate Milk,Farm Basket,Dairy & Eggs,1 litre,53.07,thela_direct,Family Pack Low Fat Chocolate Milk grocery product
+DEMO0594,Select Unsweetened Milk Powder,Demo Brand,Dairy & Eggs,200 g,455.0,local_vendor,Select Unsweetened Milk Powder grocery product
+DEMO0595,Value Cold Pressed Paneer,Daily Needs Demo,Dairy & Eggs,200 g,125.19,thela_direct,Value Cold Pressed Paneer grocery product
+DEMO0596,Classic Rich Taste Toor Dal,Thela Select,Rice & Dal,1 kg,165.75,local_vendor,Classic Rich Taste Toor Dal grocery product
+DEMO0597,Premium Everyday Masoor Dal,Thela Fresh,Rice & Dal,2 kg,14820.0,metro_feed,Premium Everyday Masoor Dal grocery product
+DEMO0598,Select Pure Basmati Rice,Local Farm,Rice & Dal,5 kg,127.99,local_vendor,Select Pure Basmati Rice grocery product
+DEMO0599,Fresh Harvest Atta,Farm Basket,Atta,10 kg,6649.5,metro_feed,
+DEMO0600,Value Traditional Sunflower Oil,Synthetic Foods,Oils & Ghee,1 litre,135.1,thela_direct,Value Traditional Sunflower Oil grocery product
+DEMO0601,Premium Farmhouse Ghee,Daily Needs Demo,Oils & Ghee,200 ml,47092.5,metro_feed,Premium Farmhouse Ghee grocery product
+DEMO0602,Daily Whole Grain Shampoo,Thela Fresh,Personal Care,200 ml,153.01,thela_direct,Daily Whole Grain Shampoo grocery product
+DEMO0603,Family Pack Fortified Brinjal,Godavari Dairy,Vegetables,1 kg,27.62,local_vendor,Family Pack Fortified Brinjal grocery product
+DEMO0604,Fresh Unsweetened Tomato,Farm Basket,Vegetables,1 kg,27.52,thela_direct,Fresh Unsweetened Tomato grocery product
+DEMO0605,Value Long Grain Onion,Demo Brand,Vegetables,500 g,41.89,local_vendor,Value Long Grain Onion grocery product
+DEMO0606,Classic Cold Pressed Potato,Synthetic Foods,Vegetables,1 kg,2790.0,metro_feed,Classic Cold Pressed Potato grocery product
+DEMO0607,Family Pack Everyday Apple,Thela Select,Fruits,500 g,182.0,local_vendor,Family Pack Everyday Apple grocery product
+DEMO0608,Select Natural Toothpaste,Thela Fresh,Personal Care,150 g,10764.0,metro_feed,Select Natural Toothpaste grocery product
+DEMO0609,Fresh Family Choice Dishwash Liquid,Deccan Gold,Household,1 litre,101.65,thela_direct,
+DEMO0610,Classic Traditional Coffee,Farm Basket,Beverages,500 g,32604.0,metro_feed,Classic Traditional Coffee grocery product
+DEMO0611,Premium Organic Salt,Synthetic Foods,Staples,500 g,24.6,thela_direct,Premium Organic Salt grocery product
+DEMO0612,Daily Farmhouse Sugar,Green Valley Demo,Staples,2 kg,52.36,local_vendor,Daily Farmhouse Sugar grocery product
+DEMO0613,Select Unsweetened Milk,Deccan Gold,Dairy & Eggs,2 litre,75.27,thela_direct,Select Unsweetened Milk grocery product
+DEMO0614,Fresh Long Grain Chocolate Milk,Local Farm,Dairy & Eggs,200 ml,71.5,local_vendor,Fresh Long Grain Chocolate Milk grocery product
+DEMO0615,Classic Cold Pressed Milk Powder,Farm Basket,Dairy & Eggs,500 g,47092.5,metro_feed,Classic Cold Pressed Milk Powder grocery product
+DEMO0616,Daily Everyday Paneer,Green Valley Demo,Dairy & Eggs,500 g,129.28,local_vendor,Daily Everyday Paneer grocery product
+DEMO0617,Family Pack Natural Toor Dal,Daily Needs Demo,Rice & Dal,2 kg,22230.0,metro_feed,Family Pack Natural Toor Dal grocery product
+DEMO0618,Select Pure Masoor Dal,Thela Fresh,Rice & Dal,500 g,111.8,thela_direct,Select Pure Masoor Dal grocery product
+DEMO0619,Value Traditional Basmati Rice,Deccan Gold,Rice & Dal,10 kg,13299.0,metro_feed,Value Traditional Basmati Rice grocery product
+DEMO0620,Classic Organic Atta,Farm Basket,Atta,1 kg,53.07,thela_direct,Classic Organic Atta grocery product
+DEMO0621,PREMIUM FARMHOUSE SUNFLOWER OIL,Demo Brand,Oils & Ghee,2 litre,182.0,local_vendor,Premium Farmhouse Sunflower Oil grocery product
+DEMO0622,Family Pack Fortified Ghee,Daily Needs Demo,Oils & Ghee,500 ml,486.85,thela_direct,Family Pack Fortified Ghee grocery product
+DEMO0623,Fresh Low Fat Shampoo,Thela Select,Personal Care,500 ml,158.02,local_vendor,Fresh Low Fat Shampoo grocery product
+DEMO0624,Value Unsweetened Brinjal,Thela Fresh,Vegetables,250 g,3705.0,metro_feed,Value Unsweetened Brinjal grocery product
+DEMO0625,Premium Cold Pressed Tomato,Local Farm,Vegetables,2 kg,37.23,local_vendor,Premium Cold Pressed Tomato grocery product
+DEMO0626,Daily Rich Taste Onion,Farm Basket,Vegetables,1 kg,3348.0,metro_feed,Daily Rich Taste Onion grocery product
+DEMO0627,Family Pack Everyday Potato,Synthetic Foods,Vegetables,5 kg,37.63,thela_direct,Family Pack Everyday Potato grocery product
+DEMO0628,Fresh Family Choice Apple,Daily Needs Demo,Fruits,1 kg,14490.0,metro_feed,
+DEMO0629,Value Harvest Toothpaste,Thela Fresh,Personal Care,200 g,111.28,thela_direct,Value Harvest Toothpaste grocery product
+DEMO0630,Classic Traditional Dishwash Liquid,Godavari Dairy,Household,250 ml,136.47,local_vendor,Classic Traditional Dishwash Liquid grocery product
+DEMO0631,Family Pack Farmhouse Coffee,Farm Basket,Beverages,100 g,245.96,thela_direct,Family Pack Farmhouse Coffee grocery product
+DEMO0632,Select Whole Grain Salt,Demo Brand,Staples,1 kg,19.69,local_vendor,Select Whole Grain Salt grocery product
+DEMO0633,Fresh Fortified Sugar,Synthetic Foods,Staples,5 kg,5440.5,metro_feed,Fresh Fortified Sugar grocery product
+DEMO0634,Classic Cold Pressed Milk,Godavari Dairy,Dairy & Eggs,500 ml,78.0,local_vendor,Classic Cold Pressed Milk grocery product
+DEMO0635,Premium Rich Taste Chocolate Milk,Deccan Gold,Dairy & Eggs,500 ml,7400.25,metro_feed,Premium Rich Taste Chocolate Milk grocery product
+DEMO0636,Daily Everyday Milk Powder,Farm Basket,Dairy & Eggs,1 kg,374.5,thela_direct,Daily Everyday Milk Powder grocery product
+DEMO0637,Select Pure Paneer,Synthetic Foods,Dairy & Eggs,1 kg,10260.0,metro_feed,Select Pure Paneer grocery product
+DEMO0638,Fresh Harvest Toor Dal,Daily Needs Demo,Rice & Dal,500 g,167.7,thela_direct,
+DEMO0639,Value Traditional Masoor Dal,Thela Select,Rice & Dal,1 kg,89.5,local_vendor,Value Traditional Masoor Dal grocery product
+DEMO0640,Daily Farmhouse Basmati Rice,Deccan Gold,Rice & Dal,1 kg,106.15,thela_direct,Daily Farmhouse Basmati Rice grocery product
+DEMO0641,Family Pack Whole Grain Atta,Local Farm,Atta,5 kg,71.5,local_vendor,Family Pack Whole Grain Atta grocery product
+DEMO0642,Select Fortified Sunflower Oil,Farm Basket,Oils & Ghee,500 ml,18837.0,metro_feed,Select Fortified Sunflower Oil grocery product
+DEMO0643,Value Unsweetened Ghee,Green Valley Demo,Oils & Ghee,1 litre,386.75,local_vendor,Value Unsweetened Ghee grocery product
+DEMO0644,Classic Long Grain Shampoo,Daily Needs Demo,Personal Care,100 ml,16302.0,metro_feed,Classic Long Grain Shampoo grocery product
+DEMO0645,Premium Cold Pressed Brinjal,Thela Fresh,Vegetables,500 g,27.95,thela_direct,Premium Cold Pressed Brinjal grocery product
+DEMO0646,Family Pack Everyday Tomato,Deccan Gold,Vegetables,500 g,3868.8,metro_feed,Family Pack Everyday Tomato grocery product
+DEMO0647,Select Natural Onion,Farm Basket,Vegetables,5 kg,45.16,thela_direct,Select Natural Onion grocery product
+DEMO0648,Value Family Choice Potato,Demo Brand,Vegetables,500 g,39.0,local_vendor,
+DEMO0649,Premium Traditional Apple,Daily Needs Demo,Fruits,2 kg,194.74,thela_direct,Premium Traditional Apple grocery product
+DEMO0650,Daily Organic Toothpaste,Thela Select,Personal Care,100 g,114.92,local_vendor,Daily Organic Toothpaste grocery product
+DEMO0651,Family Pack Farmhouse Dishwash Liquid,Thela Fresh,Household,500 ml,14079.0,metro_feed,Family Pack Farmhouse Dishwash Liquid grocery product
+DEMO0652,Fresh Fortified Coffee,Local Farm,Beverages,200 g,255.97,local_vendor,Fresh Fortified Coffee grocery product
+DEMO0653,Value Low Fat Salt,Farm Basket,Staples,2 kg,2659.8,metro_feed,Value Low Fat Salt grocery product
+DEMO0654,Classic Unsweetened Sugar,Synthetic Foods,Staples,1 kg,43.42,thela_direct,Classic Unsweetened Sugar grocery product
+DEMO0655,Daily Everyday Milk,Thela Fresh,Dairy & Eggs,1 litre,6210.0,metro_feed,Daily Everyday Milk grocery product
+DEMO0656,Select Natural Chocolate Milk,Deccan Gold,Dairy & Eggs,1 litre,58.85,thela_direct,Select Natural Chocolate Milk grocery product
+DEMO0657,Fresh Pure Milk Powder,Local Farm,Dairy & Eggs,200 g,502.78,local_vendor,Fresh Pure Milk Powder grocery product
+DEMO0658,Classic Traditional Paneer,Synthetic Foods,Dairy & Eggs,200 g,100.62,thela_direct,Classic Traditional Paneer grocery product
+DEMO0659,Premium Organic Toor Dal,Green Valley Demo,Rice & Dal,1 kg,134.25,local_vendor,Premium Organic Toor Dal grocery product
+DEMO0660,Daily Farmhouse Masoor Dal,Daily Needs Demo,Rice & Dal,2 kg,12090.0,metro_feed,Daily Farmhouse Masoor Dal grocery product
+DEMO0661,Select Fortified Basmati Rice,Godavari Dairy,Rice & Dal,5 kg,143.0,local_vendor,Select Fortified Basmati Rice grocery product
+DEMO0662,Fresh Low Fat Atta,Deccan Gold,Atta,10 kg,7400.25,metro_feed,Fresh Low Fat Atta grocery product
+DEMO0663,Value Unsweetened Sunflower Oil,Farm Basket,Oils & Ghee,1 litre,149.8,thela_direct,Value Unsweetened Sunflower Oil grocery product
+DEMO0664,Daily Cold Pressed Ghee,Synthetic Foods,Oils & Ghee,200 ml,51870.0,metro_feed,Daily Cold Pressed Ghee grocery product
+DEMO0665,Family Pack Rich Taste Shampoo,Daily Needs Demo,Personal Care,200 ml,122.98,thela_direct,Family Pack Rich Taste Shampoo grocery product
+DEMO0666,Select Everyday Brinjal,Thela Select,Vegetables,1 kg,22.38,local_vendor,Select Everyday Brinjal grocery product
+DEMO0667,Value Family Choice Tomato,Deccan Gold,Vegetables,1 kg,30.88,thela_direct,
+DEMO0668,Classic Harvest Onion,Local Farm,Vegetables,500 g,46.8,local_vendor,Classic Harvest Onion grocery product
+DEMO0669,Premium Traditional Potato,Farm Basket,Vegetables,1 kg,3105.0,metro_feed,Premium Traditional Potato grocery product
+DEMO0670,Family Pack Farmhouse Apple,Green Valley Demo,Fruits,500 g,201.11,local_vendor,Family Pack Farmhouse Apple grocery product
+DEMO0671,Select Whole Grain Toothpaste,Daily Needs Demo,Personal Care,150 g,11856.0,metro_feed,Select Whole Grain Toothpaste grocery product
+DEMO0672,Fresh Fortified Dishwash Liquid,Thela Fresh,Household,1 litre,81.7,thela_direct,Fresh Fortified Dishwash Liquid grocery product
+DEMO0673,Premium Unsweetened Coffee,Deccan Gold,Beverages,500 g,26598.0,metro_feed,Premium Unsweetened Coffee grocery product
+DEMO0674,Daily Long Grain Salt,Farm Basket,Staples,500 g,27.6,thela_direct,Daily Long Grain Salt grocery product
+DEMO0675,Family Pack Cold Pressed Sugar,Demo Brand,Staples,2 kg,58.5,local_vendor,Family Pack Cold Pressed Sugar grocery product
+DEMO0676,Fresh Pure Milk,Thela Fresh,Dairy & Eggs,2 litre,83.46,thela_direct,Fresh Pure Milk grocery product
+DEMO0677,Value Harvest Chocolate Milk,Godavari Dairy,Dairy & Eggs,200 ml,79.01,local_vendor,
+DEMO0678,Classic Traditional Milk Powder,Deccan Gold,Dairy & Eggs,500 g,51870.0,metro_feed,Classic Traditional Milk Powder grocery product
+DEMO0679,Daily Farmhouse Paneer,Demo Brand,Dairy & Eggs,500 g,104.72,local_vendor,Daily Farmhouse Paneer grocery product
+DEMO0680,Family Pack Whole Grain Toor Dal,Synthetic Foods,Rice & Dal,2 kg,18135.0,metro_feed,Family Pack Whole Grain Toor Dal grocery product
+DEMO0681,Fresh Fortified Masoor Dal,Daily Needs Demo,Rice & Dal,500 g,125.45,thela_direct,Fresh Fortified Masoor Dal grocery product
+DEMO0682,Classic Unsweetened Basmati Rice,Thela Fresh,Rice & Dal,10 kg,14800.5,metro_feed,Classic Unsweetened Basmati Rice grocery product
+DEMO0683,Premium Long Grain Atta,Deccan Gold,Atta,1 kg,58.85,thela_direct,Premium Long Grain Atta grocery product
+DEMO0684,Daily Cold Pressed Sunflower Oil,Local Farm,Oils & Ghee,2 litre,201.11,local_vendor,Daily Cold Pressed Sunflower Oil grocery product
+DEMO0685,Select Everyday Ghee,Synthetic Foods,Oils & Ghee,500 ml,391.3,thela_direct,Select Everyday Ghee grocery product
+DEMO0686,Fresh Natural Shampoo,Green Valley Demo,Personal Care,500 ml,127.99,local_vendor,Fresh Natural Shampoo grocery product
+DEMO0687,Value Family Choice Brinjal,Daily Needs Demo,Vegetables,250 g,3022.5,metro_feed,
+DEMO0688,Premium Traditional Tomato,Godavari Dairy,Vegetables,2 kg,41.6,local_vendor,Premium Traditional Tomato grocery product
+DEMO0689,Family Pack Organic Onion,Deccan Gold,Vegetables,1 kg,3726.0,metro_feed,Family Pack Organic Onion grocery product
+DEMO0690,Select Farmhouse Potato,Farm Basket,Vegetables,5 kg,41.73,thela_direct,Select Farmhouse Potato grocery product
+DEMO0691,Value Fortified Apple,Synthetic Foods,Fruits,1 kg,15960.0,metro_feed,Value Fortified Apple grocery product
+DEMO0692,Classic Low Fat Toothpaste,Daily Needs Demo,Personal Care,200 g,89.44,thela_direct,Classic Low Fat Toothpaste grocery product
+DEMO0693,Premium Unsweetened Dishwash Liquid,Thela Select,Household,250 ml,110.53,local_vendor,Premium Unsweetened Dishwash Liquid grocery product
+DEMO0694,Family Pack Cold Pressed Coffee,Deccan Gold,Beverages,100 g,275.99,thela_direct,Family Pack Cold Pressed Coffee grocery product
+DEMO0695,Select Rich Taste Salt,Local Farm,Staples,1 kg,22.0,local_vendor,Select Rich Taste Salt grocery product
+DEMO0696,Fresh Everyday Sugar,Farm Basket,Staples,5 kg,6054.75,metro_feed,Fresh Everyday Sugar grocery product
+DEMO0697,Premium Traditional Milk,Thela Select,Dairy & Eggs,500 ml,86.19,local_vendor,Premium Traditional Milk grocery product
+DEMO0698,Daily Organic Chocolate Milk,Thela Fresh,Dairy & Eggs,500 ml,8151.0,metro_feed,Daily Organic Chocolate Milk grocery product
+DEMO0699,Family Pack Farmhouse Milk Powder,Deccan Gold,Dairy & Eggs,1 kg,301.0,thela_direct,Family Pack Farmhouse Milk Powder grocery product
+DEMO0700,Fresh Fortified Paneer,Farm Basket,Dairy & Eggs,1 kg,8370.0,metro_feed,Fresh Fortified Paneer grocery product
+DEMO0701,Value Low Fat Toor Dal,Synthetic Foods,Rice & Dal,500 g,188.18,thela_direct,Value Low Fat Toor Dal grocery product
+DEMO0702,Classic Unsweetened Masoor Dal,Green Valley Demo,Rice & Dal,1 kg,100.0,local_vendor,Classic Unsweetened Masoor Dal grocery product
+DEMO0703,Daily Cold Pressed Basmati Rice,Thela Fresh,Rice & Dal,1 kg,117.7,thela_direct,Daily Cold Pressed Basmati Rice grocery product
+DEMO0704,Family Pack Rich Taste Atta,Godavari Dairy,Atta,5 kg,79.01,local_vendor,Family Pack Rich Taste Atta grocery product
+DEMO0705,Select Everyday Sunflower Oil,Deccan Gold,Oils & Ghee,500 ml,20748.0,metro_feed,Select Everyday Sunflower Oil grocery product
+DEMO0706,Classic Family Choice Ghee,Demo Brand,Oils & Ghee,1 litre,313.25,local_vendor,
+DEMO0707,Premium Harvest Shampoo,Synthetic Foods,Personal Care,100 ml,13299.0,metro_feed,Premium Harvest Shampoo grocery product
+DEMO0708,Daily Traditional Brinjal,Daily Needs Demo,Vegetables,500 g,31.36,thela_direct,Daily Traditional Brinjal grocery product
+DEMO0709,Select Farmhouse Tomato,Thela Fresh,Vegetables,500 g,4305.6,metro_feed,Select Farmhouse Tomato grocery product
+DEMO0710,Fresh Whole Grain Onion,Deccan Gold,Vegetables,5 kg,50.08,thela_direct,Fresh Whole Grain Onion grocery product
+DEMO0711,Value Fortified Potato,Local Farm,Vegetables,500 g,43.09,local_vendor,Value Fortified Potato grocery product
+DEMO0712,Premium Unsweetened Apple,Synthetic Foods,Fruits,2 kg,156.52,thela_direct,Premium Unsweetened Apple grocery product
+DEMO0713,Daily Long Grain Toothpaste,Green Valley Demo,Personal Care,100 g,93.08,local_vendor,Daily Long Grain Toothpaste grocery product
+DEMO0714,Select Cold Pressed Dishwash Liquid,Daily Needs Demo,Household,500 ml,11485.5,metro_feed,Select Cold Pressed Dishwash Liquid grocery product
+DEMO0715,Value Everyday Coffee,Godavari Dairy,Beverages,200 g,286.0,local_vendor,Value Everyday Coffee grocery product
+DEMO0716,Classic Pure Salt,Deccan Gold,Staples,2 kg,2960.1,metro_feed,
+DEMO0717,Premium Family Choice Sugar,Farm Basket,Staples,1 kg,48.15,thela_direct,Premium Family Choice Sugar grocery product
+DEMO0718,Family Pack Farmhouse Milk,Daily Needs Demo,Dairy & Eggs,1 litre,6840.0,metro_feed,Family Pack Farmhouse Milk grocery product
+DEMO0719,Select Whole Grain Chocolate Milk,Thela Fresh,Dairy & Eggs,1 litre,47.3,thela_direct,Select Whole Grain Chocolate Milk grocery product
+DEMO0720,Fresh Fortified Milk Powder,Godavari Dairy,Dairy & Eggs,200 g,407.23,local_vendor,Fresh Fortified Milk Powder grocery product
+DEMO0721,Classic Unsweetened Paneer,Farm Basket,Dairy & Eggs,200 g,112.91,thela_direct,Classic Unsweetened Paneer grocery product
+DEMO0722,Daily Long Grain Toor Dal,Demo Brand,Rice & Dal,1 kg,150.0,local_vendor,Daily Long Grain Toor Dal grocery product
+DEMO0723,Family Pack Cold Pressed Masoor Dal,Synthetic Foods,Rice & Dal,2 kg,13455.0,metro_feed,Family Pack Cold Pressed Masoor Dal grocery product
+DEMO0724,Fresh Everyday Basmati Rice,Thela Select,Rice & Dal,5 kg,158.02,local_vendor,Fresh Everyday Basmati Rice grocery product
+DEMO0725,Value Natural Atta,Thela Fresh,Atta,10 kg,8151.0,metro_feed,Value Natural Atta grocery product
+DEMO0726,Classic Family Choice Sunflower Oil,Deccan Gold,Oils & Ghee,1 litre,120.4,thela_direct,
+DEMO0727,Daily Traditional Ghee,Farm Basket,Oils & Ghee,200 ml,42315.0,metro_feed,Daily Traditional Ghee grocery product
+DEMO0728,Family Pack Organic Shampoo,Synthetic Foods,Personal Care,200 ml,138.0,thela_direct,Family Pack Organic Shampoo grocery product
+DEMO0729,Select Farmhouse Brinjal,Green Valley Demo,Vegetables,1 kg,25.0,local_vendor,Select Farmhouse Brinjal grocery product
+DEMO0730,Classic Fortified Tomato,Thela Fresh,Vegetables,1 kg,34.24,thela_direct,Classic Fortified Tomato grocery product
+DEMO0731,Premium Low Fat Onion,Godavari Dairy,Vegetables,500 g,51.71,local_vendor,Premium Low Fat Onion grocery product
+DEMO0732,Daily Unsweetened Potato,Deccan Gold,Vegetables,1 kg,3420.0,metro_feed,Daily Unsweetened Potato grocery product
+DEMO0733,Select Cold Pressed Apple,Demo Brand,Fruits,500 g,162.89,local_vendor,Select Cold Pressed Apple grocery product
+DEMO0734,Fresh Rich Taste Toothpaste,Synthetic Foods,Personal Care,150 g,9672.0,metro_feed,Fresh Rich Taste Toothpaste grocery product
+DEMO0735,Value Everyday Dishwash Liquid,Daily Needs Demo,Household,1 litre,91.67,thela_direct,Value Everyday Dishwash Liquid grocery product
+DEMO0736,Premium Family Choice Coffee,Thela Fresh,Beverages,500 g,29601.0,metro_feed,Premium Family Choice Coffee grocery product
+DEMO0737,Daily Harvest Salt,Deccan Gold,Staples,500 g,30.6,thela_direct,Daily Harvest Salt grocery product
+DEMO0738,Family Pack Traditional Sugar,Local Farm,Staples,2 kg,64.64,local_vendor,Family Pack Traditional Sugar grocery product
+DEMO0739,Value Fortified Milk,Daily Needs Demo,Dairy & Eggs,2 litre,67.08,thela_direct,Value Fortified Milk grocery product
+DEMO0740,Classic Low Fat Chocolate Milk,Thela Select,Dairy & Eggs,200 ml,63.99,local_vendor,Classic Low Fat Chocolate Milk grocery product
+DEMO0741,Premium Unsweetened Milk Powder,Thela Fresh,Dairy & Eggs,500 g,42315.0,metro_feed,Premium Unsweetened Milk Powder grocery product
+DEMO0742,Family Pack Cold Pressed Paneer,Local Farm,Dairy & Eggs,500 g,117.0,local_vendor,Family Pack Cold Pressed Paneer grocery product
+DEMO0743,Select Rich Taste Toor Dal,Farm Basket,Rice & Dal,2 kg,20182.5,metro_feed,Select Rich Taste Toor Dal grocery product
+DEMO0744,Fresh Everyday Masoor Dal,Synthetic Foods,Rice & Dal,500 g,139.1,thela_direct,Fresh Everyday Masoor Dal grocery product
+DEMO0745,Classic Family Choice Basmati Rice,Daily Needs Demo,Rice & Dal,10 kg,16302.0,metro_feed,
+DEMO0746,Premium Harvest Atta,Thela Fresh,Atta,1 kg,47.3,thela_direct,Premium Harvest Atta grocery product
+DEMO0747,Family Pack Traditional Sunflower Oil,Godavari Dairy,Oils & Ghee,2 litre,162.89,local_vendor,Family Pack Traditional Sunflower Oil grocery product
+DEMO0748,Fresh Farmhouse Ghee,Farm Basket,Oils & Ghee,500 ml,439.07,thela_direct,Fresh Farmhouse Ghee grocery product
+DEMO0749,Value Whole Grain Shampoo,Demo Brand,Personal Care,500 ml,143.0,local_vendor,Value Whole Grain Shampoo grocery product
+DEMO0750,Classic Fortified Brinjal,Synthetic Foods,Vegetables,250 g,3363.75,metro_feed,Classic Fortified Brinjal grocery product
+DEMO0751,Daily Unsweetened Tomato,Thela Select,Vegetables,2 kg,45.97,local_vendor,Daily Unsweetened Tomato grocery product
+DEMO0752,Family Pack Long Grain Onion,Thela Fresh,Vegetables,1 kg,4104.0,metro_feed,Family Pack Long Grain Onion grocery product
+DEMO0753,Select Cold Pressed Potato,Deccan Gold,Vegetables,5 kg,33.54,thela_direct,Select Cold Pressed Potato grocery product
+DEMO0754,Value Everyday Apple,Farm Basket,Fruits,1 kg,13020.0,metro_feed,Value Everyday Apple grocery product
+DEMO0755,Premium Pure Toothpaste,Synthetic Foods,Personal Care,200 g,100.36,thela_direct,
+DEMO0756,Daily Family Choice Dishwash Liquid,Green Valley Demo,Household,250 ml,123.5,local_vendor,Daily Family Choice Dishwash Liquid grocery product
+DEMO0757,Select Traditional Coffee,Thela Fresh,Beverages,100 g,306.02,thela_direct,Select Traditional Coffee grocery product
+DEMO0758,Fresh Organic Salt,Godavari Dairy,Staples,1 kg,24.31,local_vendor,Fresh Organic Salt grocery product
+DEMO0759,Value Farmhouse Sugar,Deccan Gold,Staples,5 kg,6669.0,metro_feed,Value Farmhouse Sugar grocery product
+DEMO0760,Premium Unsweetened Milk,Green Valley Demo,Dairy & Eggs,500 ml,69.81,local_vendor,Premium Unsweetened Milk grocery product
+DEMO0761,Daily Long Grain Chocolate Milk,Daily Needs Demo,Dairy & Eggs,500 ml,6649.5,metro_feed,Daily Long Grain Chocolate Milk grocery product
+DEMO0762,Family Pack Cold Pressed Milk Powder,Thela Fresh,Dairy & Eggs,1 kg,337.75,thela_direct,Family Pack Cold Pressed Milk Powder grocery product
+DEMO0763,Value Everyday Paneer,Deccan Gold,Dairy & Eggs,1 kg,9315.0,metro_feed,Value Everyday Paneer grocery product
+DEMO0764,Classic Natural Toor Dal,Farm Basket,Rice & Dal,500 g,208.65,thela_direct,Classic Natural Toor Dal grocery product
+DEMO0765,Premium Family Choice Masoor Dal,Demo Brand,Rice & Dal,1 kg,110.5,local_vendor,
+DEMO0766,FAMILY PACK TRADITIONAL BASMATI RICE,Daily Needs Demo,Rice & Dal,1 kg,94.6,thela_direct,Family Pack Traditional Basmati Rice grocery product
+DEMO0767,Select Organic Atta,Thela Select,Atta,5 kg,63.99,local_vendor,Select Organic Atta grocery product
+DEMO0768,Fresh Farmhouse Sunflower Oil,Thela Fresh,Oils & Ghee,500 ml,16926.0,metro_feed,Fresh Farmhouse Sunflower Oil grocery product
+DEMO0769,Classic Fortified Ghee,Local Farm,Oils & Ghee,1 litre,350.0,local_vendor,Classic Fortified Ghee grocery product
+DEMO0770,Premium Low Fat Shampoo,Farm Basket,Personal Care,100 ml,14800.5,metro_feed,Premium Low Fat Shampoo grocery product
+DEMO0771,Daily Unsweetened Brinjal,Synthetic Foods,Vegetables,500 g,34.77,thela_direct,Daily Unsweetened Brinjal grocery product
+DEMO0772,Fresh Cold Pressed Tomato,Daily Needs Demo,Vegetables,500 g,4742.4,metro_feed,Fresh Cold Pressed Tomato grocery product
+DEMO0773,Value Rich Taste Onion,Thela Fresh,Vegetables,5 kg,40.25,thela_direct,Value Rich Taste Onion grocery product
+DEMO0774,Classic Everyday Potato,Godavari Dairy,Vegetables,500 g,34.91,local_vendor,Classic Everyday Potato grocery product
+DEMO0775,Daily Family Choice Apple,Farm Basket,Fruits,2 kg,175.63,thela_direct,Daily Family Choice Apple grocery product
+DEMO0776,Family Pack Harvest Toothpaste,Demo Brand,Personal Care,100 g,104.0,local_vendor,Family Pack Harvest Toothpaste grocery product
+DEMO0777,Select Traditional Dishwash Liquid,Synthetic Foods,Household,500 ml,12782.25,metro_feed,Select Traditional Dishwash Liquid grocery product
+DEMO0778,Value Farmhouse Coffee,Thela Select,Beverages,200 g,316.03,local_vendor,Value Farmhouse Coffee grocery product
+DEMO0779,Classic Whole Grain Salt,Thela Fresh,Staples,2 kg,3260.4,metro_feed,Classic Whole Grain Salt grocery product
+DEMO0780,Daily Fortified Sugar,Deccan Gold,Staples,1 kg,38.7,thela_direct,Daily Fortified Sugar grocery product
+DEMO0781,Select Cold Pressed Milk,Synthetic Foods,Dairy & Eggs,1 litre,5580.0,metro_feed,Select Cold Pressed Milk grocery product
+DEMO0782,Fresh Rich Taste Chocolate Milk,Daily Needs Demo,Dairy & Eggs,1 litre,53.07,thela_direct,Fresh Rich Taste Chocolate Milk grocery product
+DEMO0783,Value Everyday Milk Powder,Thela Select,Dairy & Eggs,200 g,455.0,local_vendor,Value Everyday Milk Powder grocery product
+DEMO0784,Premium Family Choice Paneer,Deccan Gold,Dairy & Eggs,200 g,125.19,thela_direct,
+DEMO0785,Daily Harvest Toor Dal,Local Farm,Rice & Dal,1 kg,165.75,local_vendor,Daily Harvest Toor Dal grocery product
+DEMO0786,Family Pack Traditional Masoor Dal,Farm Basket,Rice & Dal,2 kg,14820.0,metro_feed,Family Pack Traditional Masoor Dal grocery product
+DEMO0787,Fresh Farmhouse Basmati Rice,Green Valley Demo,Rice & Dal,5 kg,127.99,local_vendor,Fresh Farmhouse Basmati Rice grocery product
+DEMO0788,Classic Whole Grain Atta,Daily Needs Demo,Atta,10 kg,6649.5,metro_feed,Classic Whole Grain Atta grocery product
+DEMO0789,Premium Fortified Sunflower Oil,Thela Fresh,Oils & Ghee,1 litre,135.1,thela_direct,Premium Fortified Sunflower Oil grocery product
+DEMO0790,Family Pack Unsweetened Ghee,Deccan Gold,Oils & Ghee,200 ml,47092.5,metro_feed,Family Pack Unsweetened Ghee grocery product
+DEMO0791,Select Long Grain Shampoo,Farm Basket,Personal Care,200 ml,153.01,thela_direct,Select Long Grain Shampoo grocery product
+DEMO0792,Fresh Cold Pressed Brinjal,Demo Brand,Vegetables,1 kg,27.62,local_vendor,Fresh Cold Pressed Brinjal grocery product
+DEMO0793,Classic Everyday Tomato,Daily Needs Demo,Vegetables,1 kg,27.52,thela_direct,Classic Everyday Tomato grocery product
+DEMO0794,Premium Pure Onion,Thela Select,Vegetables,500 g,41.89,local_vendor,
+DEMO0795,Daily Family Choice Potato,Thela Fresh,Vegetables,1 kg,2790.0,metro_feed,Daily Family Choice Potato grocery product
+DEMO0796,Fresh Traditional Apple,Local Farm,Fruits,500 g,182.0,local_vendor,Fresh Traditional Apple grocery product
+DEMO0797,Value Organic Toothpaste,Farm Basket,Personal Care,150 g,10764.0,metro_feed,Value Organic Toothpaste grocery product
+DEMO0798,Classic Farmhouse Dishwash Liquid,Synthetic Foods,Household,1 litre,101.65,thela_direct,Classic Farmhouse Dishwash Liquid grocery product
+DEMO0799,Daily Fortified Coffee,Daily Needs Demo,Beverages,500 g,32604.0,metro_feed,Daily Fortified Coffee grocery product
+DEMO0800,Family Pack Low Fat Salt,Thela Fresh,Staples,500 g,24.6,thela_direct,Family Pack Low Fat Salt grocery product
+DEMO0801,Select Unsweetened Sugar,Godavari Dairy,Staples,2 kg,52.36,local_vendor,Select Unsweetened Sugar grocery product
+DEMO0802,Value Everyday Milk,Synthetic Foods,Dairy & Eggs,2 litre,75.27,thela_direct,Value Everyday Milk grocery product
+DEMO0803,Classic Natural Chocolate Milk,Green Valley Demo,Dairy & Eggs,200 ml,71.5,local_vendor,Classic Natural Chocolate Milk grocery product
+DEMO0804,Premium Family Choice Milk Powder,Daily Needs Demo,Dairy & Eggs,500 g,47092.5,metro_feed,
+DEMO0805,Select Traditional Paneer,Godavari Dairy,Dairy & Eggs,500 g,129.28,local_vendor,Select Traditional Paneer grocery product
+DEMO0806,Fresh Organic Toor Dal,Deccan Gold,Rice & Dal,2 kg,22230.0,metro_feed,Fresh Organic Toor Dal grocery product
+DEMO0807,Value Farmhouse Masoor Dal,Farm Basket,Rice & Dal,500 g,111.8,thela_direct,Value Farmhouse Masoor Dal grocery product
+DEMO0808,Premium Fortified Basmati Rice,Synthetic Foods,Rice & Dal,10 kg,13299.0,metro_feed,Premium Fortified Basmati Rice grocery product
+DEMO0809,Daily Low Fat Atta,Daily Needs Demo,Atta,1 kg,53.07,thela_direct,Daily Low Fat Atta grocery product
+DEMO0810,Family Pack Unsweetened Sunflower Oil,Thela Select,Oils & Ghee,2 litre,182.0,local_vendor,Family Pack Unsweetened Sunflower Oil grocery product
+DEMO0811,Fresh Cold Pressed Ghee,Deccan Gold,Oils & Ghee,500 ml,486.85,thela_direct,Fresh Cold Pressed Ghee grocery product
+DEMO0812,Value Rich Taste Shampoo,Local Farm,Personal Care,500 ml,158.02,local_vendor,Value Rich Taste Shampoo grocery product
+DEMO0813,Premium Everyday Brinjal,Farm Basket,Vegetables,250 g,3705.0,metro_feed,Premium Everyday Brinjal grocery product
+DEMO0814,Family Pack Family Choice Tomato,Green Valley Demo,Vegetables,2 kg,37.23,local_vendor,Family Pack Family Choice Tomato grocery product
+DEMO0815,Select Harvest Onion,Daily Needs Demo,Vegetables,1 kg,3348.0,metro_feed,Select Harvest Onion grocery product
+DEMO0816,Fresh Traditional Potato,Thela Fresh,Vegetables,5 kg,37.63,thela_direct,Fresh Traditional Potato grocery product
+DEMO0817,Classic Farmhouse Apple,Deccan Gold,Fruits,1 kg,14490.0,metro_feed,Classic Farmhouse Apple grocery product
+DEMO0818,Premium Whole Grain Toothpaste,Farm Basket,Personal Care,200 g,111.28,thela_direct,Premium Whole Grain Toothpaste grocery product
+DEMO0819,Daily Fortified Dishwash Liquid,Demo Brand,Household,250 ml,136.47,local_vendor,Daily Fortified Dishwash Liquid grocery product
+DEMO0820,Select Unsweetened Coffee,Daily Needs Demo,Beverages,100 g,245.96,thela_direct,Select Unsweetened Coffee grocery product
+DEMO0821,Value Long Grain Salt,Thela Select,Staples,1 kg,19.69,local_vendor,Value Long Grain Salt grocery product
+DEMO0822,Classic Cold Pressed Sugar,Thela Fresh,Staples,5 kg,5440.5,metro_feed,Classic Cold Pressed Sugar grocery product
+DEMO0823,Daily Family Choice Milk,Demo Brand,Dairy & Eggs,500 ml,78.0,local_vendor,
+DEMO0824,Family Pack Harvest Chocolate Milk,Synthetic Foods,Dairy & Eggs,500 ml,7400.25,metro_feed,Family Pack Harvest Chocolate Milk grocery product
+DEMO0825,Select Traditional Milk Powder,Daily Needs Demo,Dairy & Eggs,1 kg,374.5,thela_direct,Select Traditional Milk Powder grocery product
+DEMO0826,Value Farmhouse Paneer,Thela Fresh,Dairy & Eggs,1 kg,10260.0,metro_feed,Value Farmhouse Paneer grocery product
+DEMO0827,Classic Whole Grain Toor Dal,Deccan Gold,Rice & Dal,500 g,167.7,thela_direct,Classic Whole Grain Toor Dal grocery product
+DEMO0828,Premium Fortified Masoor Dal,Local Farm,Rice & Dal,1 kg,89.5,local_vendor,Premium Fortified Masoor Dal grocery product
+DEMO0829,Select Unsweetened Basmati Rice,Synthetic Foods,Rice & Dal,1 kg,106.15,thela_direct,Select Unsweetened Basmati Rice grocery product
+DEMO0830,Fresh Long Grain Atta,Green Valley Demo,Atta,5 kg,71.5,local_vendor,Fresh Long Grain Atta grocery product
+DEMO0831,Value Cold Pressed Sunflower Oil,Daily Needs Demo,Oils & Ghee,500 ml,18837.0,metro_feed,Value Cold Pressed Sunflower Oil grocery product
+DEMO0832,Premium Everyday Ghee,Godavari Dairy,Oils & Ghee,1 litre,386.75,local_vendor,Premium Everyday Ghee grocery product
+DEMO0833,Daily Pure Shampoo,Deccan Gold,Personal Care,100 ml,16302.0,metro_feed,
+DEMO0834,Family Pack Family Choice Brinjal,Farm Basket,Vegetables,500 g,27.95,thela_direct,Family Pack Family Choice Brinjal grocery product
+DEMO0835,Fresh Traditional Tomato,Synthetic Foods,Vegetables,500 g,3868.8,metro_feed,Fresh Traditional Tomato grocery product
+DEMO0836,Value Organic Onion,Daily Needs Demo,Vegetables,5 kg,45.16,thela_direct,Value Organic Onion grocery product
+DEMO0837,Classic Farmhouse Potato,Thela Select,Vegetables,500 g,39.0,local_vendor,Classic Farmhouse Potato grocery product
+DEMO0838,Family Pack Fortified Apple,Deccan Gold,Fruits,2 kg,194.74,thela_direct,Family Pack Fortified Apple grocery product
+DEMO0839,SELECT LOW FAT TOOTHPASTE,Local Farm,Personal Care,100 g,114.92,local_vendor,Select Low Fat Toothpaste grocery product
+DEMO0840,Fresh Unsweetened Dishwash Liquid,Farm Basket,Household,500 ml,14079.0,metro_feed,Fresh Unsweetened Dishwash Liquid grocery product
+DEMO0841,Classic Cold Pressed Coffee,Green Valley Demo,Beverages,200 g,255.97,local_vendor,Classic Cold Pressed Coffee grocery product
+DEMO0842,Premium Rich Taste Salt,Daily Needs Demo,Staples,2 kg,2659.8,metro_feed,Premium Rich Taste Salt grocery product
+DEMO0843,Daily Natural Sugar,Thela Fresh,Staples,1 kg,43.42,thela_direct,
+DEMO0844,Select Traditional Milk,Farm Basket,Dairy & Eggs,1 litre,6210.0,metro_feed,Select Traditional Milk grocery product
+DEMO0845,Fresh Organic Chocolate Milk,Synthetic Foods,Dairy & Eggs,1 litre,58.85,thela_direct,Fresh Organic Chocolate Milk grocery product
+DEMO0846,Classic Farmhouse Milk Powder,Green Valley Demo,Dairy & Eggs,200 g,502.78,local_vendor,Classic Farmhouse Milk Powder grocery product
+DEMO0847,Daily Fortified Paneer,Thela Fresh,Dairy & Eggs,200 g,100.62,thela_direct,Daily Fortified Paneer grocery product
+DEMO0848,Family Pack Low Fat Toor Dal,Godavari Dairy,Rice & Dal,1 kg,134.25,local_vendor,Family Pack Low Fat Toor Dal grocery product
+DEMO0849,Select Unsweetened Masoor Dal,Deccan Gold,Rice & Dal,2 kg,12090.0,metro_feed,Select Unsweetened Masoor Dal grocery product
+DEMO0850,Value Cold Pressed Basmati Rice,Demo Brand,Rice & Dal,5 kg,143.0,local_vendor,Value Cold Pressed Basmati Rice grocery product
+DEMO0851,Classic Rich Taste Atta,Synthetic Foods,Atta,10 kg,7400.25,metro_feed,Classic Rich Taste Atta grocery product
+DEMO0852,Premium Everyday Sunflower Oil,Daily Needs Demo,Oils & Ghee,1 litre,149.8,thela_direct,Premium Everyday Sunflower Oil grocery product
+DEMO0853,Family Pack Family Choice Ghee,Thela Fresh,Oils & Ghee,200 ml,51870.0,metro_feed,Family Pack Family Choice Ghee grocery product
+DEMO0854,Fresh Harvest Shampoo,Deccan Gold,Personal Care,200 ml,122.98,thela_direct,Fresh Harvest Shampoo grocery product
+DEMO0855,Value Traditional Brinjal,Local Farm,Vegetables,1 kg,22.38,local_vendor,Value Traditional Brinjal grocery product
+DEMO0856,Premium Farmhouse Tomato,Synthetic Foods,Vegetables,1 kg,30.88,thela_direct,Premium Farmhouse Tomato grocery product
+DEMO0857,Daily Whole Grain Onion,Green Valley Demo,Vegetables,500 g,46.8,local_vendor,Daily Whole Grain Onion grocery product
+DEMO0858,Family Pack Fortified Potato,Daily Needs Demo,Vegetables,1 kg,3105.0,metro_feed,Family Pack Fortified Potato grocery product
+DEMO0859,Fresh Unsweetened Apple,Godavari Dairy,Fruits,500 g,201.11,local_vendor,Fresh Unsweetened Apple grocery product
+DEMO0860,Value Long Grain Toothpaste,Deccan Gold,Personal Care,150 g,11856.0,metro_feed,Value Long Grain Toothpaste grocery product
+DEMO0861,Classic Cold Pressed Dishwash Liquid,Farm Basket,Household,1 litre,81.7,thela_direct,Classic Cold Pressed Dishwash Liquid grocery product
+DEMO0862,Family Pack Natural Coffee,Synthetic Foods,Beverages,500 g,26598.0,metro_feed,
+DEMO0863,Select Pure Salt,Daily Needs Demo,Staples,500 g,27.6,thela_direct,Select Pure Salt grocery product
+DEMO0864,Fresh Family Choice Sugar,Thela Select,Staples,2 kg,58.5,local_vendor,Fresh Family Choice Sugar grocery product
+DEMO0865,Classic Farmhouse Milk,Farm Basket,Dairy & Eggs,2 litre,83.46,thela_direct,Classic Farmhouse Milk grocery product
+DEMO0866,Premium Whole Grain Chocolate Milk,Demo Brand,Dairy & Eggs,200 ml,79.01,local_vendor,Premium Whole Grain Chocolate Milk grocery product
+DEMO0867,Daily Fortified Milk Powder,Synthetic Foods,Dairy & Eggs,500 g,51870.0,metro_feed,Daily Fortified Milk Powder grocery product
+DEMO0868,Select Unsweetened Paneer,Thela Select,Dairy & Eggs,500 g,104.72,local_vendor,Select Unsweetened Paneer grocery product
+DEMO0869,Fresh Long Grain Toor Dal,Thela Fresh,Rice & Dal,2 kg,18135.0,metro_feed,Fresh Long Grain Toor Dal grocery product
+DEMO0870,Value Cold Pressed Masoor Dal,Deccan Gold,Rice & Dal,500 g,125.45,thela_direct,Value Cold Pressed Masoor Dal grocery product
+DEMO0871,Daily Everyday Basmati Rice,Farm Basket,Rice & Dal,10 kg,14800.5,metro_feed,Daily Everyday Basmati Rice grocery product
+DEMO0872,Family Pack Pure Atta,Synthetic Foods,Atta,1 kg,58.85,thela_direct,
+DEMO0873,Select Family Choice Sunflower Oil,Green Valley Demo,Oils & Ghee,2 litre,201.11,local_vendor,Select Family Choice Sunflower Oil grocery product
+DEMO0874,Value Traditional Ghee,Thela Fresh,Oils & Ghee,500 ml,391.3,thela_direct,Value Traditional Ghee grocery product
+DEMO0875,Classic Organic Shampoo,Godavari Dairy,Personal Care,500 ml,127.99,local_vendor,Classic Organic Shampoo grocery product
+DEMO0876,Premium Farmhouse Brinjal,Deccan Gold,Vegetables,250 g,3022.5,metro_feed,Premium Farmhouse Brinjal grocery product
+DEMO0877,Family Pack Fortified Tomato,Demo Brand,Vegetables,2 kg,41.6,local_vendor,Family Pack Fortified Tomato grocery product
+DEMO0878,Select Low Fat Onion,Synthetic Foods,Vegetables,1 kg,3726.0,metro_feed,Select Low Fat Onion grocery product
+DEMO0879,Value Unsweetened Potato,Daily Needs Demo,Vegetables,5 kg,41.73,thela_direct,Value Unsweetened Potato grocery product
+DEMO0880,Premium Cold Pressed Apple,Thela Fresh,Fruits,1 kg,15960.0,metro_feed,Premium Cold Pressed Apple grocery product
+DEMO0881,Daily Rich Taste Toothpaste,Deccan Gold,Personal Care,200 g,89.44,thela_direct,Daily Rich Taste Toothpaste grocery product
+DEMO0882,Family Pack Natural Dishwash Liquid,Local Farm,Household,250 ml,110.53,local_vendor,
+DEMO0883,Fresh Family Choice Coffee,Synthetic Foods,Beverages,100 g,275.99,thela_direct,Fresh Family Choice Coffee grocery product
+DEMO0884,Value Harvest Salt,Green Valley Demo,Staples,1 kg,22.0,local_vendor,Value Harvest Salt grocery product
+DEMO0885,Classic Traditional Sugar,Daily Needs Demo,Staples,5 kg,6054.75,metro_feed,Classic Traditional Sugar grocery product
+DEMO0886,Daily Fortified Milk,Local Farm,Dairy & Eggs,500 ml,86.19,local_vendor,Daily Fortified Milk grocery product
+DEMO0887,Select Low Fat Chocolate Milk,Farm Basket,Dairy & Eggs,500 ml,8151.0,metro_feed,Select Low Fat Chocolate Milk grocery product
+DEMO0888,Fresh Unsweetened Milk Powder,Synthetic Foods,Dairy & Eggs,1 kg,301.0,thela_direct,Fresh Unsweetened Milk Powder grocery product
+DEMO0889,Classic Cold Pressed Paneer,Daily Needs Demo,Dairy & Eggs,1 kg,8370.0,metro_feed,Classic Cold Pressed Paneer grocery product
+DEMO0890,Premium Rich Taste Toor Dal,Thela Fresh,Rice & Dal,500 g,188.18,thela_direct,Premium Rich Taste Toor Dal grocery product
+DEMO0891,Daily Everyday Masoor Dal,Godavari Dairy,Rice & Dal,1 kg,100.0,local_vendor,Daily Everyday Masoor Dal grocery product
+DEMO0892,Select Family Choice Basmati Rice,Farm Basket,Rice & Dal,1 kg,117.7,thela_direct,Select Family Choice Basmati Rice grocery product
+DEMO0893,Fresh Harvest Atta,Demo Brand,Atta,5 kg,79.01,local_vendor,Fresh Harvest Atta grocery product
+DEMO0894,Value Traditional Sunflower Oil,Synthetic Foods,Oils & Ghee,500 ml,20748.0,metro_feed,Value Traditional Sunflower Oil grocery product
+DEMO0895,Daily Farmhouse Ghee,Thela Select,Oils & Ghee,1 litre,313.25,local_vendor,Daily Farmhouse Ghee grocery product
+DEMO0896,Family Pack Whole Grain Shampoo,Thela Fresh,Personal Care,100 ml,13299.0,metro_feed,Family Pack Whole Grain Shampoo grocery product
+DEMO0897,Select Fortified Brinjal,Deccan Gold,Vegetables,500 g,31.36,thela_direct,Select Fortified Brinjal grocery product
+DEMO0898,Value Unsweetened Tomato,Farm Basket,Vegetables,500 g,4305.6,metro_feed,Value Unsweetened Tomato grocery product
+DEMO0899,Classic Long Grain Onion,Synthetic Foods,Vegetables,5 kg,50.08,thela_direct,Classic Long Grain Onion grocery product
+DEMO0900,Premium Cold Pressed Potato,Green Valley Demo,Vegetables,500 g,43.09,local_vendor,Premium Cold Pressed Potato grocery product
+DEMO0901,Family Pack Natural Apple,Thela Fresh,Fruits,2 kg,156.52,thela_direct,
+DEMO0902,Select Pure Toothpaste,Godavari Dairy,Personal Care,100 g,93.08,local_vendor,Select Pure Toothpaste grocery product
+DEMO0903,Fresh Family Choice Dishwash Liquid,Deccan Gold,Household,500 ml,11485.5,metro_feed,Fresh Family Choice Dishwash Liquid grocery product
+DEMO0904,Premium Traditional Coffee,Demo Brand,Beverages,200 g,286.0,local_vendor,Premium Traditional Coffee grocery product
+DEMO0905,Daily Organic Salt,Synthetic Foods,Staples,2 kg,2960.1,metro_feed,Daily Organic Salt grocery product
+DEMO0906,Family Pack Farmhouse Sugar,Daily Needs Demo,Staples,1 kg,48.15,thela_direct,Family Pack Farmhouse Sugar grocery product
+DEMO0907,Fresh Unsweetened Milk,Deccan Gold,Dairy & Eggs,1 litre,6840.0,metro_feed,Fresh Unsweetened Milk grocery product
+DEMO0908,Value Long Grain Chocolate Milk,Farm Basket,Dairy & Eggs,1 litre,47.3,thela_direct,Value Long Grain Chocolate Milk grocery product
+DEMO0909,Classic Cold Pressed Milk Powder,Demo Brand,Dairy & Eggs,200 g,407.23,local_vendor,Classic Cold Pressed Milk Powder grocery product
+DEMO0910,Daily Everyday Paneer,Daily Needs Demo,Dairy & Eggs,200 g,112.91,thela_direct,Daily Everyday Paneer grocery product
+DEMO0911,Family Pack Pure Toor Dal,Thela Select,Rice & Dal,1 kg,150.0,local_vendor,
+DEMO0912,FRESH FAMILY CHOICE MASOOR DAL,Thela Fresh,Rice & Dal,2 kg,13455.0,metro_feed,Fresh Family Choice Masoor Dal grocery product
+DEMO0913,Classic Traditional Basmati Rice,Local Farm,Rice & Dal,5 kg,158.02,local_vendor,Classic Traditional Basmati Rice grocery product
+DEMO0914,Premium Organic Atta,Farm Basket,Atta,10 kg,8151.0,metro_feed,Premium Organic Atta grocery product
+DEMO0915,Daily Farmhouse Sunflower Oil,Synthetic Foods,Oils & Ghee,1 litre,120.4,thela_direct,Daily Farmhouse Sunflower Oil grocery product
+DEMO0916,Select Fortified Ghee,Daily Needs Demo,Oils & Ghee,200 ml,42315.0,metro_feed,Select Fortified Ghee grocery product
+DEMO0917,Fresh Low Fat Shampoo,Thela Fresh,Personal Care,200 ml,138.0,thela_direct,Fresh Low Fat Shampoo grocery product
+DEMO0918,Value Unsweetened Brinjal,Godavari Dairy,Vegetables,1 kg,25.0,local_vendor,Value Unsweetened Brinjal grocery product
+DEMO0919,Premium Cold Pressed Tomato,Farm Basket,Vegetables,1 kg,34.24,thela_direct,Premium Cold Pressed Tomato grocery product
+DEMO0920,Family Pack Rich Taste Onion,Demo Brand,Vegetables,500 g,51.71,local_vendor,Family Pack Rich Taste Onion grocery product
+DEMO0921,Select Natural Potato,Synthetic Foods,Vegetables,1 kg,3420.0,metro_feed,
+DEMO0922,Value Family Choice Apple,Thela Select,Fruits,500 g,162.89,local_vendor,Value Family Choice Apple grocery product
+DEMO0923,Classic Harvest Toothpaste,Thela Fresh,Personal Care,150 g,9672.0,metro_feed,Classic Harvest Toothpaste grocery product
+DEMO0924,Premium Traditional Dishwash Liquid,Deccan Gold,Household,1 litre,91.67,thela_direct,Premium Traditional Dishwash Liquid grocery product
+DEMO0925,Family Pack Farmhouse Coffee,Farm Basket,Beverages,500 g,29601.0,metro_feed,Family Pack Farmhouse Coffee grocery product
+DEMO0926,Select Whole Grain Salt,Synthetic Foods,Staples,500 g,30.6,thela_direct,Select Whole Grain Salt grocery product
+DEMO0927,Fresh Fortified Sugar,Green Valley Demo,Staples,2 kg,64.64,local_vendor,Fresh Fortified Sugar grocery product
+DEMO0928,Premium Cold Pressed Milk,Deccan Gold,Dairy & Eggs,2 litre,67.08,thela_direct,Premium Cold Pressed Milk grocery product
+DEMO0929,Daily Rich Taste Chocolate Milk,Local Farm,Dairy & Eggs,200 ml,63.99,local_vendor,Daily Rich Taste Chocolate Milk grocery product
+DEMO0930,Family Pack Everyday Milk Powder,Farm Basket,Dairy & Eggs,500 g,42315.0,metro_feed,Family Pack Everyday Milk Powder grocery product
+DEMO0931,Fresh Family Choice Paneer,Green Valley Demo,Dairy & Eggs,500 g,117.0,local_vendor,Fresh Family Choice Paneer grocery product
+DEMO0932,Value Harvest Toor Dal,Daily Needs Demo,Rice & Dal,2 kg,20182.5,metro_feed,Value Harvest Toor Dal grocery product
+DEMO0933,Classic Traditional Masoor Dal,Thela Fresh,Rice & Dal,500 g,139.1,thela_direct,Classic Traditional Masoor Dal grocery product
+DEMO0934,Daily Farmhouse Basmati Rice,Deccan Gold,Rice & Dal,10 kg,16302.0,metro_feed,Daily Farmhouse Basmati Rice grocery product
+DEMO0935,Family Pack Whole Grain Atta,Farm Basket,Atta,1 kg,47.3,thela_direct,Family Pack Whole Grain Atta grocery product
+DEMO0936,Select Fortified Sunflower Oil,Demo Brand,Oils & Ghee,2 litre,162.89,local_vendor,Select Fortified Sunflower Oil grocery product
+DEMO0937,Classic Unsweetened Ghee,Daily Needs Demo,Oils & Ghee,500 ml,439.07,thela_direct,Classic Unsweetened Ghee grocery product
+DEMO0938,Premium Long Grain Shampoo,Thela Select,Personal Care,500 ml,143.0,local_vendor,Premium Long Grain Shampoo grocery product
+DEMO0939,Daily Cold Pressed Brinjal,Thela Fresh,Vegetables,250 g,3363.75,metro_feed,Daily Cold Pressed Brinjal grocery product
+DEMO0940,Select Natural Tomato,Local Farm,Vegetables,2 kg,45.97,local_vendor,
+DEMO0941,Fresh Pure Onion,Farm Basket,Vegetables,1 kg,4104.0,metro_feed,Fresh Pure Onion grocery product
+DEMO0942,Value Family Choice Potato,Synthetic Foods,Vegetables,5 kg,33.54,thela_direct,Value Family Choice Potato grocery product
+DEMO0943,Premium Traditional Apple,Daily Needs Demo,Fruits,1 kg,13020.0,metro_feed,Premium Traditional Apple grocery product
+DEMO0944,Daily Organic Toothpaste,Thela Fresh,Personal Care,200 g,100.36,thela_direct,Daily Organic Toothpaste grocery product
+DEMO0945,Select Farmhouse Dishwash Liquid,Godavari Dairy,Household,250 ml,123.5,local_vendor,Select Farmhouse Dishwash Liquid grocery product
+DEMO0946,Value Fortified Coffee,Farm Basket,Beverages,100 g,306.02,thela_direct,Value Fortified Coffee grocery product
+DEMO0947,Classic Low Fat Salt,Demo Brand,Staples,1 kg,24.31,local_vendor,Classic Low Fat Salt grocery product
+DEMO0948,Premium Unsweetened Sugar,Synthetic Foods,Staples,5 kg,6669.0,metro_feed,Premium Unsweetened Sugar grocery product
+DEMO0949,Family Pack Everyday Milk,Godavari Dairy,Dairy & Eggs,500 ml,69.81,local_vendor,Family Pack Everyday Milk grocery product
+DEMO0950,Select Pure Chocolate Milk,Deccan Gold,Dairy & Eggs,500 ml,6649.5,metro_feed,
+DEMO0951,Fresh Family Choice Milk Powder,Farm Basket,Dairy & Eggs,1 kg,337.75,thela_direct,Fresh Family Choice Milk Powder grocery product
+DEMO0952,Classic Traditional Paneer,Synthetic Foods,Dairy & Eggs,1 kg,9315.0,metro_feed,Classic Traditional Paneer grocery product
+DEMO0953,Daily Organic Toor Dal,Daily Needs Demo,Rice & Dal,500 g,208.65,thela_direct,Daily Organic Toor Dal grocery product
+DEMO0954,Family Pack Farmhouse Masoor Dal,Thela Select,Rice & Dal,1 kg,110.5,local_vendor,Family Pack Farmhouse Masoor Dal grocery product
+DEMO0955,Fresh Fortified Basmati Rice,Deccan Gold,Rice & Dal,1 kg,94.6,thela_direct,Fresh Fortified Basmati Rice grocery product
+DEMO0956,Value Low Fat Atta,Local Farm,Atta,5 kg,63.99,local_vendor,Value Low Fat Atta grocery product
+DEMO0957,Classic Unsweetened Sunflower Oil,Farm Basket,Oils & Ghee,500 ml,16926.0,metro_feed,Classic Unsweetened Sunflower Oil grocery product
+DEMO0958,Daily Cold Pressed Ghee,Green Valley Demo,Oils & Ghee,1 litre,350.0,local_vendor,Daily Cold Pressed Ghee grocery product
+DEMO0959,Family Pack Rich Taste Shampoo,Daily Needs Demo,Personal Care,100 ml,14800.5,metro_feed,Family Pack Rich Taste Shampoo grocery product
+DEMO0960,Select Natural Brinjal,Thela Fresh,Vegetables,500 g,34.77,thela_direct,
+DEMO0961,Classic Family Choice Tomato,Deccan Gold,Vegetables,500 g,4742.4,metro_feed,Classic Family Choice Tomato grocery product
+DEMO0962,Premium Harvest Onion,Farm Basket,Vegetables,5 kg,40.25,thela_direct,Premium Harvest Onion grocery product
+DEMO0963,Daily Traditional Potato,Demo Brand,Vegetables,500 g,34.91,local_vendor,Daily Traditional Potato grocery product
+DEMO0964,Select Farmhouse Apple,Daily Needs Demo,Fruits,2 kg,175.63,thela_direct,Select Farmhouse Apple grocery product
+DEMO0965,Fresh Whole Grain Toothpaste,Thela Select,Personal Care,100 g,104.0,local_vendor,Fresh Whole Grain Toothpaste grocery product
+DEMO0966,Value Fortified Dishwash Liquid,Thela Fresh,Household,500 ml,12782.25,metro_feed,Value Fortified Dishwash Liquid grocery product
+DEMO0967,Premium Unsweetened Coffee,Local Farm,Beverages,200 g,316.03,local_vendor,Premium Unsweetened Coffee grocery product
+DEMO0968,Daily Long Grain Salt,Farm Basket,Staples,2 kg,3260.4,metro_feed,Daily Long Grain Salt grocery product
+DEMO0969,Family Pack Cold Pressed Sugar,Synthetic Foods,Staples,1 kg,38.7,thela_direct,Family Pack Cold Pressed Sugar grocery product
+DEMO0970,Value Family Choice Milk,Thela Fresh,Dairy & Eggs,1 litre,5580.0,metro_feed,Value Family Choice Milk grocery product
+DEMO0971,Classic Harvest Chocolate Milk,Deccan Gold,Dairy & Eggs,1 litre,53.07,thela_direct,Classic Harvest Chocolate Milk grocery product
+DEMO0972,Premium Traditional Milk Powder,Local Farm,Dairy & Eggs,200 g,455.0,local_vendor,Premium Traditional Milk Powder grocery product
+DEMO0973,Family Pack Farmhouse Paneer,Synthetic Foods,Dairy & Eggs,200 g,125.19,thela_direct,Family Pack Farmhouse Paneer grocery product
+DEMO0974,Select Whole Grain Toor Dal,Green Valley Demo,Rice & Dal,1 kg,165.75,local_vendor,Select Whole Grain Toor Dal grocery product
+DEMO0975,Fresh Fortified Masoor Dal,Daily Needs Demo,Rice & Dal,2 kg,14820.0,metro_feed,Fresh Fortified Masoor Dal grocery product
+DEMO0976,Classic Unsweetened Basmati Rice,Godavari Dairy,Rice & Dal,5 kg,127.99,local_vendor,Classic Unsweetened Basmati Rice grocery product
+DEMO0977,Premium Long Grain Atta,Deccan Gold,Atta,10 kg,6649.5,metro_feed,Premium Long Grain Atta grocery product
+DEMO0978,Family Pack Cold Pressed Sunflower Oil,Farm Basket,Oils & Ghee,1 litre,135.1,thela_direct,Family Pack Cold Pressed Sunflower Oil grocery product
+DEMO0979,Fresh Natural Ghee,Synthetic Foods,Oils & Ghee,200 ml,47092.5,metro_feed,
+DEMO0980,Value Pure Shampoo,Daily Needs Demo,Personal Care,200 ml,153.01,thela_direct,Value Pure Shampoo grocery product
+DEMO0981,Classic Family Choice Brinjal,Thela Select,Vegetables,1 kg,27.62,local_vendor,Classic Family Choice Brinjal grocery product
+DEMO0982,Daily Traditional Tomato,Deccan Gold,Vegetables,1 kg,27.52,thela_direct,Daily Traditional Tomato grocery product
+DEMO0983,Family Pack Organic Onion,Local Farm,Vegetables,500 g,41.89,local_vendor,Family Pack Organic Onion grocery product
+DEMO0984,Select Farmhouse Potato,Farm Basket,Vegetables,1 kg,2790.0,metro_feed,Select Farmhouse Potato grocery product
+DEMO0985,Value Fortified Apple,Green Valley Demo,Fruits,500 g,182.0,local_vendor,Value Fortified Apple grocery product
+DEMO0986,Premium Low Fat Toothpaste,Daily Needs Demo,Personal Care,150 g,10764.0,metro_feed,Premium Low Fat Toothpaste grocery product
+DEMO0987,Daily Unsweetened Dishwash Liquid,Thela Fresh,Household,1 litre,101.65,thela_direct,Daily Unsweetened Dishwash Liquid grocery product
+DEMO0988,Select Cold Pressed Coffee,Deccan Gold,Beverages,500 g,32604.0,metro_feed,Select Cold Pressed Coffee grocery product
+DEMO0989,Fresh Everyday Salt,Farm Basket,Staples,500 g,24.6,thela_direct,
+DEMO0990,Value Natural Sugar,Demo Brand,Staples,2 kg,52.36,local_vendor,Value Natural Sugar grocery product
+DEMO0991,Premium Traditional Milk,Thela Fresh,Dairy & Eggs,2 litre,75.27,thela_direct,Premium Traditional Milk grocery product
+DEMO0992,Daily Organic Chocolate Milk,Godavari Dairy,Dairy & Eggs,200 ml,71.5,local_vendor,Daily Organic Chocolate Milk grocery product
+DEMO0993,Family Pack Farmhouse Milk Powder,Deccan Gold,Dairy & Eggs,500 g,47092.5,metro_feed,Family Pack Farmhouse Milk Powder grocery product
+DEMO0994,Value Fortified Paneer,Demo Brand,Dairy & Eggs,500 g,129.28,local_vendor,Value Fortified Paneer grocery product
+DEMO0995,Classic Low Fat Toor Dal,Synthetic Foods,Rice & Dal,2 kg,22230.0,metro_feed,Classic Low Fat Toor Dal grocery product
+DEMO0996,Premium Unsweetened Masoor Dal,Daily Needs Demo,Rice & Dal,500 g,111.8,thela_direct,Premium Unsweetened Masoor Dal grocery product
+DEMO0997,Family Pack Cold Pressed Basmati Rice,Thela Fresh,Rice & Dal,10 kg,13299.0,metro_feed,Family Pack Cold Pressed Basmati Rice grocery product
+DEMO0998,Select Rich Taste Atta,Deccan Gold,Atta,1 kg,53.07,thela_direct,Select Rich Taste Atta grocery product
+DEMO0999,Fresh Natural Sunflower Oil,Local Farm,Oils & Ghee,2 litre,182.0,local_vendor,
+DEMO1000,Classic Family Choice Ghee,Synthetic Foods,Oils & Ghee,500 ml,486.85,thela_direct,Classic Family Choice Ghee grocery product
+DEMO1001,Premium Harvest Shampoo,Green Valley Demo,Personal Care,500 ml,158.02,local_vendor,Premium Harvest Shampoo grocery product
+DEMO1002,Daily Traditional Brinjal,Daily Needs Demo,Vegetables,250 g,3705.0,metro_feed,Daily Traditional Brinjal grocery product
+DEMO1003,Fresh Farmhouse Tomato,Godavari Dairy,Vegetables,2 kg,37.23,local_vendor,Fresh Farmhouse Tomato grocery product
+DEMO1004,Value Whole Grain Onion,Deccan Gold,Vegetables,1 kg,3348.0,metro_feed,Value Whole Grain Onion grocery product
+DEMO1005,Classic Fortified Potato,Farm Basket,Vegetables,5 kg,37.63,thela_direct,Classic Fortified Potato grocery product
+DEMO1006,Daily Unsweetened Apple,Synthetic Foods,Fruits,1 kg,14490.0,metro_feed,Daily Unsweetened Apple grocery product
+DEMO1007,Family Pack Long Grain Toothpaste,Daily Needs Demo,Personal Care,200 g,111.28,thela_direct,Family Pack Long Grain Toothpaste grocery product
+DEMO1008,Select Cold Pressed Dishwash Liquid,Thela Select,Household,250 ml,136.47,local_vendor,Select Cold Pressed Dishwash Liquid grocery product
+DEMO1009,Value Natural Coffee,Deccan Gold,Beverages,100 g,245.96,thela_direct,Value Natural Coffee grocery product
+DEMO1010,Classic Pure Salt,Local Farm,Staples,1 kg,19.69,local_vendor,Classic Pure Salt grocery product
+DEMO1011,Daily Family Choice Sugar,Farm Basket,Staples,5 kg,5440.5,metro_feed,Daily Family Choice Sugar grocery product
+DEMO1012,Select Farmhouse Milk,Thela Select,Dairy & Eggs,500 ml,78.0,local_vendor,Select Farmhouse Milk grocery product
+DEMO1013,Fresh Whole Grain Chocolate Milk,Thela Fresh,Dairy & Eggs,500 ml,7400.25,metro_feed,Fresh Whole Grain Chocolate Milk grocery product
+DEMO1014,Value Fortified Milk Powder,Deccan Gold,Dairy & Eggs,1 kg,374.5,thela_direct,Value Fortified Milk Powder grocery product
+DEMO1015,Premium Unsweetened Paneer,Farm Basket,Dairy & Eggs,1 kg,10260.0,metro_feed,Premium Unsweetened Paneer grocery product
+DEMO1016,Daily Long Grain Toor Dal,Synthetic Foods,Rice & Dal,500 g,167.7,thela_direct,Daily Long Grain Toor Dal grocery product
+DEMO1017,Family Pack Cold Pressed Masoor Dal,Green Valley Demo,Rice & Dal,1 kg,89.5,local_vendor,Family Pack Cold Pressed Masoor Dal grocery product
+DEMO1018,Fresh Natural Basmati Rice,Thela Fresh,Rice & Dal,1 kg,106.15,thela_direct,
+DEMO1019,Classic Pure Atta,Godavari Dairy,Atta,5 kg,71.5,local_vendor,Classic Pure Atta grocery product
+DEMO1020,Premium Family Choice Sunflower Oil,Deccan Gold,Oils & Ghee,500 ml,18837.0,metro_feed,Premium Family Choice Sunflower Oil grocery product
+DEMO1021,Family Pack Traditional Ghee,Demo Brand,Oils & Ghee,1 litre,386.75,local_vendor,Family Pack Traditional Ghee grocery product
+DEMO1022,Select Organic Shampoo,Synthetic Foods,Personal Care,100 ml,16302.0,metro_feed,Select Organic Shampoo grocery product
+DEMO1023,Fresh Farmhouse Brinjal,Daily Needs Demo,Vegetables,500 g,27.95,thela_direct,Fresh Farmhouse Brinjal grocery product
+DEMO1024,Classic Fortified Tomato,Thela Fresh,Vegetables,500 g,3868.8,metro_feed,Classic Fortified Tomato grocery product
+DEMO1025,Premium Low Fat Onion,Deccan Gold,Vegetables,5 kg,45.16,thela_direct,Premium Low Fat Onion grocery product
+DEMO1026,Daily Unsweetened Potato,Local Farm,Vegetables,500 g,39.0,local_vendor,Daily Unsweetened Potato grocery product
+DEMO1027,Fresh Cold Pressed Apple,Synthetic Foods,Fruits,2 kg,194.74,thela_direct,Fresh Cold Pressed Apple grocery product
+DEMO1028,Value Everyday Toothpaste,Green Valley Demo,Personal Care,100 g,114.92,local_vendor,
+DEMO1029,Classic Natural Dishwash Liquid,Daily Needs Demo,Household,500 ml,14079.0,metro_feed,Classic Natural Dishwash Liquid grocery product
+DEMO1030,Daily Family Choice Coffee,Godavari Dairy,Beverages,200 g,255.97,local_vendor,Daily Family Choice Coffee grocery product
+DEMO1031,Family Pack Harvest Salt,Deccan Gold,Staples,2 kg,2659.8,metro_feed,Family Pack Harvest Salt grocery product
+DEMO1032,Select Traditional Sugar,Farm Basket,Staples,1 kg,43.42,thela_direct,Select Traditional Sugar grocery product
+DEMO1033,Value Fortified Milk,Daily Needs Demo,Dairy & Eggs,1 litre,6210.0,metro_feed,Value Fortified Milk grocery product
+DEMO1034,Classic Low Fat Chocolate Milk,Thela Fresh,Dairy & Eggs,1 litre,58.85,thela_direct,Classic Low Fat Chocolate Milk grocery product
+DEMO1035,Premium Unsweetened Milk Powder,Godavari Dairy,Dairy & Eggs,200 g,502.78,local_vendor,Premium Unsweetened Milk Powder grocery product
+DEMO1036,Select Cold Pressed Paneer,Farm Basket,Dairy & Eggs,200 g,100.62,thela_direct,Select Cold Pressed Paneer grocery product
+DEMO1037,Fresh Rich Taste Toor Dal,Demo Brand,Rice & Dal,1 kg,134.25,local_vendor,Fresh Rich Taste Toor Dal grocery product
+DEMO1038,Value Natural Masoor Dal,Synthetic Foods,Rice & Dal,2 kg,12090.0,metro_feed,
+DEMO1039,Premium Family Choice Basmati Rice,Thela Select,Rice & Dal,5 kg,143.0,local_vendor,Premium Family Choice Basmati Rice grocery product
+DEMO1040,Daily Harvest Atta,Thela Fresh,Atta,10 kg,7400.25,metro_feed,Daily Harvest Atta grocery product
+DEMO1041,Family Pack Traditional Sunflower Oil,Deccan Gold,Oils & Ghee,1 litre,149.8,thela_direct,Family Pack Traditional Sunflower Oil grocery product
+DEMO1042,Fresh Farmhouse Ghee,Farm Basket,Oils & Ghee,200 ml,51870.0,metro_feed,Fresh Farmhouse Ghee grocery product
+DEMO1043,Value Whole Grain Shampoo,Synthetic Foods,Personal Care,200 ml,122.98,thela_direct,Value Whole Grain Shampoo grocery product
+DEMO1044,Premium Fortified Brinjal,Green Valley Demo,Vegetables,1 kg,22.38,local_vendor,Premium Fortified Brinjal grocery product
+DEMO1045,Family Pack Unsweetened Tomato,Thela Fresh,Vegetables,1 kg,30.88,thela_direct,Family Pack Unsweetened Tomato grocery product
+DEMO1046,Select Long Grain Onion,Godavari Dairy,Vegetables,500 g,46.8,local_vendor,Select Long Grain Onion grocery product
+DEMO1047,Fresh Cold Pressed Potato,Deccan Gold,Vegetables,1 kg,3105.0,metro_feed,Fresh Cold Pressed Potato grocery product
+DEMO1048,Classic Natural Apple,Demo Brand,Fruits,500 g,201.11,local_vendor,Classic Natural Apple grocery product
+DEMO1049,Premium Pure Toothpaste,Synthetic Foods,Personal Care,150 g,11856.0,metro_feed,Premium Pure Toothpaste grocery product
+DEMO1050,Daily Family Choice Dishwash Liquid,Daily Needs Demo,Household,1 litre,81.7,thela_direct,Daily Family Choice Dishwash Liquid grocery product
+DEMO1051,Select Traditional Coffee,Thela Fresh,Beverages,500 g,26598.0,metro_feed,Select Traditional Coffee grocery product
+DEMO1052,Value Organic Salt,Deccan Gold,Staples,500 g,27.6,thela_direct,Value Organic Salt grocery product
+DEMO1053,Classic Farmhouse Sugar,Local Farm,Staples,2 kg,58.5,local_vendor,Classic Farmhouse Sugar grocery product
+DEMO1054,Daily Unsweetened Milk,Daily Needs Demo,Dairy & Eggs,2 litre,83.46,thela_direct,Daily Unsweetened Milk grocery product
+DEMO1055,Family Pack Long Grain Chocolate Milk,Thela Select,Dairy & Eggs,200 ml,79.01,local_vendor,Family Pack Long Grain Chocolate Milk grocery product
+DEMO1056,Select Cold Pressed Milk Powder,Thela Fresh,Dairy & Eggs,500 g,51870.0,metro_feed,Select Cold Pressed Milk Powder grocery product
+DEMO1057,VALUE NATURAL PANEER,Local Farm,Dairy & Eggs,500 g,104.72,local_vendor,
+DEMO1058,Classic Pure Toor Dal,Farm Basket,Rice & Dal,2 kg,18135.0,metro_feed,Classic Pure Toor Dal grocery product
+DEMO1059,Premium Family Choice Masoor Dal,Synthetic Foods,Rice & Dal,500 g,125.45,thela_direct,Premium Family Choice Masoor Dal grocery product
+DEMO1060,Select Traditional Basmati Rice,Daily Needs Demo,Rice & Dal,10 kg,14800.5,metro_feed,Select Traditional Basmati Rice grocery product
+DEMO1061,Fresh Organic Atta,Thela Fresh,Atta,1 kg,58.85,thela_direct,Fresh Organic Atta grocery product
+DEMO1062,Value Farmhouse Sunflower Oil,Godavari Dairy,Oils & Ghee,2 litre,201.11,local_vendor,Value Farmhouse Sunflower Oil grocery product
+DEMO1063,Premium Fortified Ghee,Farm Basket,Oils & Ghee,500 ml,391.3,thela_direct,Premium Fortified Ghee grocery product
+DEMO1064,Daily Low Fat Shampoo,Demo Brand,Personal Care,500 ml,127.99,local_vendor,Daily Low Fat Shampoo grocery product
+DEMO1065,Family Pack Unsweetened Brinjal,Synthetic Foods,Vegetables,250 g,3022.5,metro_feed,Family Pack Unsweetened Brinjal grocery product
+DEMO1066,Fresh Cold Pressed Tomato,Thela Select,Vegetables,2 kg,41.6,local_vendor,Fresh Cold Pressed Tomato grocery product
+DEMO1067,Value Everyday Onion,Thela Fresh,Vegetables,1 kg,3726.0,metro_feed,
+DEMO1068,Classic Natural Potato,Deccan Gold,Vegetables,5 kg,41.73,thela_direct,Classic Natural Potato grocery product
+DEMO1069,Family Pack Family Choice Apple,Farm Basket,Fruits,1 kg,15960.0,metro_feed,Family Pack Family Choice Apple grocery product
+DEMO1070,Select Harvest Toothpaste,Synthetic Foods,Personal Care,200 g,89.44,thela_direct,Select Harvest Toothpaste grocery product
+DEMO1071,Fresh Traditional Dishwash Liquid,Green Valley Demo,Household,250 ml,110.53,local_vendor,Fresh Traditional Dishwash Liquid grocery product
+DEMO1072,Classic Farmhouse Coffee,Thela Fresh,Beverages,100 g,275.99,thela_direct,Classic Farmhouse Coffee grocery product
+DEMO1073,Premium Whole Grain Salt,Godavari Dairy,Staples,1 kg,22.0,local_vendor,Premium Whole Grain Salt grocery product
+DEMO1074,Daily Fortified Sugar,Deccan Gold,Staples,5 kg,6054.75,metro_feed,Daily Fortified Sugar grocery product
+DEMO1075,Select Cold Pressed Milk,Green Valley Demo,Dairy & Eggs,500 ml,86.19,local_vendor,Select Cold Pressed Milk grocery product
+DEMO1076,Fresh Rich Taste Chocolate Milk,Daily Needs Demo,Dairy & Eggs,500 ml,8151.0,metro_feed,Fresh Rich Taste Chocolate Milk grocery product
+DEMO1077,Classic Natural Milk Powder,Thela Fresh,Dairy & Eggs,1 kg,301.0,thela_direct,
+DEMO1078,Daily Family Choice Paneer,Deccan Gold,Dairy & Eggs,1 kg,8370.0,metro_feed,Daily Family Choice Paneer grocery product
+DEMO1079,Family Pack Harvest Toor Dal,Farm Basket,Rice & Dal,500 g,188.18,thela_direct,Family Pack Harvest Toor Dal grocery product
+DEMO1080,Select Traditional Masoor Dal,Demo Brand,Rice & Dal,1 kg,100.0,local_vendor,Select Traditional Masoor Dal grocery product
+DEMO1081,Value Farmhouse Basmati Rice,Daily Needs Demo,Rice & Dal,1 kg,117.7,thela_direct,Value Farmhouse Basmati Rice grocery product
+DEMO1082,Classic Whole Grain Atta,Thela Select,Atta,5 kg,79.01,local_vendor,Classic Whole Grain Atta grocery product
+DEMO1083,Premium Fortified Sunflower Oil,Thela Fresh,Oils & Ghee,500 ml,20748.0,metro_feed,Premium Fortified Sunflower Oil grocery product
+DEMO1084,Family Pack Unsweetened Ghee,Local Farm,Oils & Ghee,1 litre,313.25,local_vendor,Family Pack Unsweetened Ghee grocery product
+DEMO1085,Fresh Long Grain Shampoo,Farm Basket,Personal Care,100 ml,13299.0,metro_feed,Fresh Long Grain Shampoo grocery product
+DEMO1086,Value Cold Pressed Brinjal,Synthetic Foods,Vegetables,500 g,31.36,thela_direct,Value Cold Pressed Brinjal grocery product
+DEMO1087,Premium Natural Tomato,Daily Needs Demo,Vegetables,500 g,4305.6,metro_feed,Premium Natural Tomato grocery product
+DEMO1088,Daily Pure Onion,Thela Fresh,Vegetables,5 kg,50.08,thela_direct,Daily Pure Onion grocery product
+DEMO1089,Family Pack Family Choice Potato,Godavari Dairy,Vegetables,500 g,43.09,local_vendor,Family Pack Family Choice Potato grocery product
+DEMO1090,Fresh Traditional Apple,Farm Basket,Fruits,2 kg,156.52,thela_direct,Fresh Traditional Apple grocery product
+DEMO1091,Value Organic Toothpaste,Demo Brand,Personal Care,100 g,93.08,local_vendor,Value Organic Toothpaste grocery product
+DEMO1092,Classic Farmhouse Dishwash Liquid,Synthetic Foods,Household,500 ml,11485.5,metro_feed,Classic Farmhouse Dishwash Liquid grocery product
+DEMO1093,Family Pack Fortified Coffee,Thela Select,Beverages,200 g,286.0,local_vendor,Family Pack Fortified Coffee grocery product
+DEMO1094,Select Low Fat Salt,Thela Fresh,Staples,2 kg,2960.1,metro_feed,Select Low Fat Salt grocery product
+DEMO1095,Fresh Unsweetened Sugar,Deccan Gold,Staples,1 kg,48.15,thela_direct,Fresh Unsweetened Sugar grocery product
+DEMO1096,Classic Natural Milk,Synthetic Foods,Dairy & Eggs,1 litre,6840.0,metro_feed,
+DEMO1097,Premium Pure Chocolate Milk,Daily Needs Demo,Dairy & Eggs,1 litre,47.3,thela_direct,Premium Pure Chocolate Milk grocery product
+DEMO1098,Daily Family Choice Milk Powder,Thela Select,Dairy & Eggs,200 g,407.23,local_vendor,Daily Family Choice Milk Powder grocery product
+DEMO1099,Select Traditional Paneer,Deccan Gold,Dairy & Eggs,200 g,112.91,thela_direct,Select Traditional Paneer grocery product

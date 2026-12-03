@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thelawala-search"
+version = "1.0.0"
+description = "Local multilingual grocery search prototype"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.40,<2",
+  "pandas>=2.0,<3",
+  "numpy>=1.24,<2.4",
+  "rapidfuzz>=3.8,<4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
