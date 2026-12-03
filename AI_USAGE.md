@@ -26,7 +26,7 @@ python -c "from streamlit.testing.v1 import AppTest; app=AppTest.from_file('app.
 python -m streamlit run app.py --server.headless true --server.port 8765
 ```
 
-The automated suite reported 62 passed, 0 failed, and 0 skipped. The AppTest UI smoke test rendered the title and single search box without app exceptions. A local Streamlit server returned HTTP 200 from its health and home endpoints. Original mode was also invoked and exited nonzero with a helpful missing `catalog.csv` message; it did not use demo files.
+The deployment verification suite reported 63 passed, 0 failed, and 0 skipped. The AppTest UI smoke test rendered the title and synthetic-data notice without app exceptions. A local Streamlit server returned HTTP 200 from its health and home endpoints. Original mode was previously invoked and exited nonzero with a helpful missing `catalog.csv` message; it did not use demo files.
 
 The original-mode check used `python -m thelawala_search.batch --mode original --input queries.txt --output outputs/original_batch_results.jsonl`; it exited with status 2 because `data/original/catalog.csv` is absent, as expected.
 
