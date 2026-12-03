@@ -1,0 +1,236 @@
+{
+  "dataset_type": "synthetic demo data",
+  "judgement_status": "AI/rule-generated provisional labels; requires manual relevance review.",
+  "query_count": 22,
+  "precision_at_10": 0.994736842105263,
+  "precision_definition": "Relevant retrieved count divided by 10 even when fewer than 10 results are returned.",
+  "ndcg_at_10": 0.996651537463213,
+  "recall_at_10": null,
+  "recall_note": "Not reported: completeness of relevant product sets has not been independently reviewed.",
+  "supported_query_zero_result_rate": 0.0,
+  "unsupported_query_rejection_rate": 1.0,
+  "budget_compliance": true,
+  "sku_validity": true,
+  "per_query": [
+    {
+      "query": "milk",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "rice",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "shampoo",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "paalu",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "పాలు",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "दूध",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "పెరుగు",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "kandi pappu",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "munagakaya",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "panner",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "MILK CHOCOLAATE",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "godavari milk",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "deccan gold oil",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 9,
+      "precision_at_10": 0.9,
+      "ndcg_at_10": 0.9363792118010483,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "oil under 200",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": true,
+      "valid_skus": true
+    },
+    {
+      "query": "ghee under 500",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": true,
+      "valid_skus": true
+    },
+    {
+      "query": "atta 5kg",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "cheap rice",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "eggplant",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "red lentils",
+      "supported": true,
+      "result_count": 10,
+      "relevant_retrieved": 10,
+      "precision_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "fish",
+      "supported": false,
+      "result_count": 0,
+      "relevant_retrieved": 0,
+      "precision_at_10": null,
+      "ndcg_at_10": null,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "phone recharge",
+      "supported": false,
+      "result_count": 0,
+      "relevant_retrieved": 0,
+      "precision_at_10": null,
+      "ndcg_at_10": null,
+      "budget_compliant": null,
+      "valid_skus": true
+    },
+    {
+      "query": "xyz123random",
+      "supported": false,
+      "result_count": 0,
+      "relevant_retrieved": 0,
+      "precision_at_10": null,
+      "ndcg_at_10": null,
+      "budget_compliant": null,
+      "valid_skus": true
+    }
+  ]
+}

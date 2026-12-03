@@ -1,0 +1,26 @@
+{
+  "dataset_type": "synthetic benchmark data",
+  "products_generated": 20000,
+  "products_searchable": 20000,
+  "loading_seconds": 0.5022772999946028,
+  "index_construction_seconds": 10.44938920000277,
+  "warmup_query_count": 5,
+  "measured_query_count": 60,
+  "latency_ms": {
+    "median": 9.673050000856165,
+    "p95": 29.44215501192957,
+    "maximum": 32.05619999789633
+  },
+  "python_version": "3.13.9",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "memory_method": "Python tracemalloc peak during an independent second load and index build; excludes native allocations.",
+  "python_memory_mib": {
+    "current": 41.99248218536377,
+    "peak": 42.99291706085205
+  },
+  "limitations": [
+    "Synthetic product text and in-memory dataset; not a production workload.",
+    "Memory values exclude native allocations made by dependencies.",
+    "Single-machine timing is indicative, not a service-level guarantee."
+  ]
+}

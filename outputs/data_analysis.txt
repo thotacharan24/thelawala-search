@@ -1,0 +1,45 @@
+Dataset source: synthetic demo data
+Data directory: C:\Users\vishr\OneDrive\Desktop\thelawala-search\data\demo
+
+Record counts
+  Catalogue records: 1100
+  Unique SKU IDs: 1100
+  Inventory records: 1070
+  Search log records: 6500
+
+Catalogue quality
+  Duplicate SKU IDs beyond first record: 0
+  Duplicate normalized name/brand/size listings beyond first: 3
+  Missing values by catalogue field: sku_id=0, name=0, brand=0, category=0, size=0, price=0, supplier=0, description=108
+  Invalid or negative prices: 0
+
+Supplier prices (normalized INR; factors from this dataset's price_units.json)
+  local_vendor: raw min/median/max=19.69/100.00/502.78; INR min/median/max=19.69/100.00/502.78; potential unit anomaly=not detected
+  metro_feed: raw min/median/max=2659.80/10260.00/51870.00; INR min/median/max=26.60/102.60/518.70; potential unit anomaly=not detected
+  thela_direct: raw min/median/max=24.60/100.36/486.85; INR min/median/max=24.60/100.36/486.85; potential unit anomaly=not detected
+  Supplier factors are configuration, not independent verification.
+
+Inventory and availability
+  Missing inventory records: 30
+  Duplicate inventory rows resolved: 0
+  Discontinued inventory records: 1
+  Active out-of-stock records: 37
+  Active available records: 1032
+  Records with restock dates: 1
+  Invalid stock quantities: 0
+  Excluded discontinued products: 1
+  Excluded missing-inventory products: 30
+  Excluded invalid/unresolved products: 0
+
+Search history
+  Organic search clicks: 721
+  Organic search add-to-cart events: 723
+  Sponsored events: 1300
+  Browse events: 1300
+  Unknown SKU references in events: 0
+  Historical zero-result records: 601
+  Historical zero-result rate: 9.25%
+  Malformed search log records: 0
+
+Inventory duplicate policy: latest valid ISO updated_at wins; if timestamps are unavailable, the first valid row is retained.
+Listing policy: discontinued, invalid-stock, and missing-inventory SKUs are excluded from customer search; exact normalized name/brand/size duplicates collapse at result time.
